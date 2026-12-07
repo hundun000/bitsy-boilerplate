@@ -55,7 +55,7 @@ NOTE: This uses parentheses "()" instead of curly braces "{}" around function
 */
 import bitsy from 'bitsy';
 import { getImageData, setImageData } from '@bitsy/hecks/src/helpers/edit image at runtime';
-import { addDualDialogTag, after, addDialogTag } from '@bitsy/hecks/src/helpers/kitsy-script-toolkit';
+import { addDualDialogTag, addDialogTag, after } from '@bitsy/hecks/src/helpers/kitsy-script-toolkit';
 import { getImage } from '@bitsy/hecks/src/helpers/utils';
 import { getVariableOrPlain } from '../helpers/hundun-toolkit';
 
@@ -109,6 +109,7 @@ function editImage(environment, parameters) {
 	for (i = 0; i < srcObj.animation.frameCount; ++i) {
 		setImageData(tgtId, i, mapObj, getImageData(srcId, i, mapObj));
 	}
+	bitsy.drawRoom(bitsy.room[bitsy.state.room], { redrawAll: true });
 }
 
 function editPalette(environment, parameters) {
@@ -139,6 +140,7 @@ function editPalette(environment, parameters) {
 
 	// set palette
 	tgtObj.col = palObj;
+	bitsy.drawRoom(bitsy.room[bitsy.state.room], { redrawAll: true });
 }
 
 // hook up the dialog tags

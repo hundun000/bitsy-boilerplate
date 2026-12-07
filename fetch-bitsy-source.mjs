@@ -4,7 +4,7 @@ import path from 'path';
 import prompts from 'prompts';
 import bitsyPaths from './bitsy-paths.json' assert { type: "json" };
 
-const bitsySourceUrl = 'https://github.com/le-doux/bitsy/blob';
+const bitsySourceUrl = 'https://raw.githubusercontent.com/le-doux/bitsy';
 const latest = 'main';
 const safeCommit = '5b9a239c74b47b0f6309effc3f6f550727a77cde';
 
@@ -24,15 +24,6 @@ async function fetchFile(url, savePath) {
 	}
 }
 
-async function copyFile(url, savePath) {
-	console.log(`copying ` + url);
-	fse.copy(url, savePath, function(err){
-		if (err) return console.error(err);
-		
-		//console.log("success!")
-	}); 
-}
-
 async function fetchBitsyFiles(version = safeCommit) {
 	console.log('installing bitsy files');
 	const templateExists = await fse.pathExists('./input/template.html');
@@ -50,8 +41,7 @@ async function fetchBitsyFiles(version = safeCommit) {
 	// arrays of paths into array of promises
 	// reference: https://github.com/le-doux/bitsy/blob/2a36b8d559fe1ccf54704f205f0745e3f947330c/editor/script/exporter.js#L31
 	return Promise.all(Object.values(bitsyPaths).map(([repoPath, savePath]) => (
-		//fetchFile([bitsySourceUrl, version, repoPath].join('/'), savePath)
-		copyFile(repoPath, savePath)
+		fetchFile([bitsySourceUrl, version, repoPath].join('/'), savePath)
 	)));
 }
 

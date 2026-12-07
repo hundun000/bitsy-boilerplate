@@ -1,6 +1,6 @@
-Bitsy Tower(jump "fun_onStart")
+Bitsy Tower(jump "fun_updateUI_all")
 
-# BITSY VERSION 7.12
+# BITSY VERSION 8.15
 
 # check "▷" and "◁" not in output gamedata
 
@@ -13,299 +13,76 @@ NAME blueprint
 255,255,255
 
 # generated from TowerBitsyMapModel
-ROOM room_floor0
-UI_floor,UI_playerFloor_2,UI_playerFloor_1,UI_playerFloor_0,0,0,0,0,UI_Hp,UI_playerHp_5,UI_playerHp_4,UI_playerHp_3,UI_playerHp_2,UI_playerHp_1,UI_playerHp_0,0
-UI_level,UI_playerLevel_2,UI_playerLevel_1,UI_playerLevel_0,0,0,0,0,UI_Atk,UI_playerAtk_2,UI_playerAtk_1,UI_playerAtk_0,0,0,0,0
-UI_money,UI_playerMoney_5,UI_playerMoney_4,UI_playerMoney_3,UI_playerMoney_2,UI_playerMoney_1,UI_playerMoney_0,0,UI_Def,UI_playerDef_2,UI_playerDef_1,UI_playerDef_0,0,0,0,0
+ROOM room_test1
+UI_floor,UI_playerFloor_2,UI_playerFloor_1,UI_playerFloor_0,0,0,0,0,UI_Hp,UI_playerHp_4,UI_playerHp_3,UI_playerHp_2,UI_playerHp_1,UI_playerHp_0,0,0
+UI_exp,UI_playerExp_4,UI_playerExp_3,UI_playerExp_2,UI_playerExp_1,UI_playerExp_0,0,0,UI_Atk,UI_playerAtk_2,UI_playerAtk_1,UI_playerAtk_0,0,0,0,0
+UI_money,UI_playerMoney_4,UI_playerMoney_3,UI_playerMoney_2,UI_playerMoney_1,UI_playerMoney_0,0,0,UI_Def,UI_playerDef_2,UI_playerDef_1,UI_playerDef_0,0,0,0,0
 0,0,0,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block
-UI_yellowKey,UI_playerYellowKey_1,UI_playerYellowKey_0,tile_block,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_upstair,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_block
-UI_blueKey,UI_playerBlueKey_1,UI_playerBlueKey_0,tile_block,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_block
-UI_redKey,UI_playerRedKey_1,UI_playerRedKey_0,tile_block,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_block
-tile_playerFaeryCross,0,0,tile_block,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_block
-0,0,0,tile_block,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_block
-0,0,0,tile_block,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_block
-0,0,0,tile_block,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_block
-0,0,0,tile_block,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_block
-0,0,0,tile_block,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,0,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_block
-0,0,0,tile_block,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_block
-0,0,0,tile_block,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_block
+UI_level,UI_playerLevel_1,UI_playerLevel_0,tile_block,0,0,0,0,0,tile_upstair,0,0,0,0,0,tile_block
+UI_yellowKey,UI_playerYellowKey_1,UI_playerYellowKey_0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+UI_blueKey,UI_playerBlueKey_1,UI_playerBlueKey_0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+UI_redKey,UI_playerRedKey_1,UI_playerRedKey_0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+tile_playerFaeryCross,0,0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+0,0,0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+0,0,0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+0,0,0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+0,0,0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+0,0,0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+0,0,0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
 0,0,0,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block
-NAME room_floor0
-ITM item_faeryCross 10,12
-EXT 9,4 room_floor1 9,13 DLG fun_downstair
+NAME room_test1
+ITM item_yellowKey 4,8
+ITM item_blueKey 5,8
+ITM item_redKey 6,8
+ITM item_defGem 7,8
+ITM item_atkGem 8,8
+ITM item_healBottle 9,8
+ITM item_bigHealBottle 10,8
+ITM item_smallFeather 12,6
+ITM item_bigFeather 13,6
+ITM item_faeryCross 11,6
+ITM item_holyWater 5,7
+ITM item_holyLight 6,7
+ITM item_compass 7,7
+ITM item_keyBox 8,7
+ITM item_hammer 9,7
+ITM item_gold 10,7
+ITM item_ironSword 4,6
+ITM item_steelSword 5,6
+ITM item_holySword 6,6
+ITM item_ironShield 7,6
+ITM item_steelShield 8,6
+ITM item_holyShield 9,6
+ITM item_iceWand 11,7
+ITM item_fireWand 12,7
+ITM item_heartWand 13,7
+EXT 9,4 room_test2 9,13 DLG fun_upstair
 PAL 0
 
 # generated from TowerBitsyMapModel
-ROOM room_floor1
-UI_floor,UI_playerFloor_2,UI_playerFloor_1,UI_playerFloor_0,0,0,0,0,UI_Hp,UI_playerHp_5,UI_playerHp_4,UI_playerHp_3,UI_playerHp_2,UI_playerHp_1,UI_playerHp_0,0
-UI_level,UI_playerLevel_2,UI_playerLevel_1,UI_playerLevel_0,0,0,0,0,UI_Atk,UI_playerAtk_2,UI_playerAtk_1,UI_playerAtk_0,0,0,0,0
-UI_money,UI_playerMoney_5,UI_playerMoney_4,UI_playerMoney_3,UI_playerMoney_2,UI_playerMoney_1,UI_playerMoney_0,0,UI_Def,UI_playerDef_2,UI_playerDef_1,UI_playerDef_0,0,0,0,0
+ROOM room_test2
+UI_floor,UI_playerFloor_2,UI_playerFloor_1,UI_playerFloor_0,0,0,0,0,UI_Hp,UI_playerHp_4,UI_playerHp_3,UI_playerHp_2,UI_playerHp_1,UI_playerHp_0,0,0
+UI_exp,UI_playerExp_4,UI_playerExp_3,UI_playerExp_2,UI_playerExp_1,UI_playerExp_0,0,0,UI_Atk,UI_playerAtk_2,UI_playerAtk_1,UI_playerAtk_0,0,0,0,0
+UI_money,UI_playerMoney_4,UI_playerMoney_3,UI_playerMoney_2,UI_playerMoney_1,UI_playerMoney_0,0,0,UI_Def,UI_playerDef_2,UI_playerDef_1,UI_playerDef_0,0,0,0,0
 0,0,0,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block
-UI_yellowKey,UI_playerYellowKey_1,UI_playerYellowKey_0,tile_block,tile_upstair,0,0,0,0,0,0,0,0,0,0,tile_block
-UI_blueKey,UI_playerBlueKey_1,UI_playerBlueKey_0,tile_block,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_block
-UI_redKey,UI_playerRedKey_1,UI_playerRedKey_0,tile_block,0,0,0,0,0,tile_blockInner,0,0,0,tile_blockInner,0,tile_block
-tile_playerFaeryCross,0,0,tile_block,0,0,0,tile_blockInner,0,tile_blockInner,0,0,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,tile_blockInner,0,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,0,0,0,tile_blockInner,0,0,0,0,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,0,0,0,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_block
-0,0,0,tile_block,tile_blockInner,0,tile_blockInner,tile_blockInner,0,0,0,0,0,0,0,tile_block
-0,0,0,tile_block,0,0,0,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_block
-0,0,0,tile_block,0,0,0,tile_blockInner,0,0,0,tile_blockInner,0,0,0,tile_block
-0,0,0,tile_block,0,0,0,tile_blockInner,0,tile_downstair,0,tile_blockInner,0,0,0,tile_block
+UI_level,UI_playerLevel_1,UI_playerLevel_0,tile_block,0,0,0,0,0,tile_upstair,0,0,0,0,0,tile_block
+UI_yellowKey,UI_playerYellowKey_1,UI_playerYellowKey_0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+UI_blueKey,UI_playerBlueKey_1,UI_playerBlueKey_0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+UI_redKey,UI_playerRedKey_1,UI_playerRedKey_0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+tile_playerFaeryCross,0,0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+0,0,0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+0,0,0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+0,0,0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+0,0,0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+0,0,0,tile_block,0,0,0,0,0,0,0,0,0,0,0,tile_block
+0,0,0,tile_block,0,0,0,0,0,tile_downstair,0,0,0,0,0,tile_block
 0,0,0,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block
-NAME room_floor1
-ITM item_yellowKey 6,4
-ITM item_yellowKey 11,6
-ITM item_yellowKey 4,7
-ITM item_yellowKey 11,7
-ITM item_yellowKey 4,9
-ITM item_yellowKey 6,13
-ITM item_yellowKey 12,13
-ITM item_yellowKey 6,14
-ITM item_yellowKey 12,14
-ITM item_yellowKey 13,14
-ITM item_yellowKey 14,14
-ITM item_blueKey 6,10
-ITM item_blueKey 14,13
-ITM item_redKey 8,13
-ITM item_defGem 4,10
-ITM item_atkGem 6,7
-ITM item_healBottle 4,6
-ITM item_healBottle 10,6
-ITM item_healBottle 12,6
-ITM item_healBottle 10,7
-ITM item_healBottle 12,7
-ITM item_healBottle 4,13
-ITM item_healBottle 4,14
-ITM item_bigHealBottle 5,13
-EXT 9,14 room_floor0 9,5 DLG fun_upstair
-EXT 4,4 room_floor2 4,5 DLG fun_downstair
-PAL 0
-
-# generated from TowerBitsyMapModel
-ROOM room_floor2
-UI_floor,UI_playerFloor_2,UI_playerFloor_1,UI_playerFloor_0,0,0,0,0,UI_Hp,UI_playerHp_5,UI_playerHp_4,UI_playerHp_3,UI_playerHp_2,UI_playerHp_1,UI_playerHp_0,0
-UI_level,UI_playerLevel_2,UI_playerLevel_1,UI_playerLevel_0,0,0,0,0,UI_Atk,UI_playerAtk_2,UI_playerAtk_1,UI_playerAtk_0,0,0,0,0
-UI_money,UI_playerMoney_5,UI_playerMoney_4,UI_playerMoney_3,UI_playerMoney_2,UI_playerMoney_1,UI_playerMoney_0,0,UI_Def,UI_playerDef_2,UI_playerDef_1,UI_playerDef_0,0,0,0,0
-0,0,0,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block
-UI_yellowKey,UI_playerYellowKey_1,UI_playerYellowKey_0,tile_block,tile_downstair,tile_blockInner,0,0,0,tile_blockInner,0,0,0,0,tile_blockInner,tile_block
-UI_blueKey,UI_playerBlueKey_1,UI_playerBlueKey_0,tile_block,0,tile_blockInner,0,tile_blockInner,0,tile_blockInner,0,0,0,0,tile_blockInner,tile_block
-UI_redKey,UI_playerRedKey_1,UI_playerRedKey_0,tile_block,0,tile_blockInner,0,tile_blockInner,0,tile_blockInner,0,0,0,0,tile_blockInner,tile_block
-tile_playerFaeryCross,0,0,tile_block,0,tile_blockInner,0,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,tile_blockInner,0,0,0,0,0,0,tile_blockInner,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,0,0,0,tile_blockInner,0,0,0,tile_blockInner,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,tile_blockInner,tile_blockInner,0,tile_blockInner,0,tile_blockInner,0,tile_blockInner,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,tile_blockInner,0,0,tile_blockInner,0,tile_blockInner,0,tile_blockInner,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,tile_blockInner,0,0,tile_blockInner,0,tile_blockInner,0,tile_blockInner,tile_block
-0,0,0,tile_block,tile_upstair,tile_blockInner,0,tile_blockInner,0,0,tile_blockInner,0,tile_blockInner,0,tile_blockInner,tile_block
-0,0,0,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block
-NAME room_floor2
-ITM item_yellowKey 12,4
-ITM item_yellowKey 12,5
-ITM item_yellowKey 6,6
-ITM item_yellowKey 8,6
-ITM item_yellowKey 12,6
-ITM item_yellowKey 6,7
-ITM item_yellowKey 8,7
-ITM item_yellowKey 6,12
-ITM item_yellowKey 6,13
-ITM item_blueKey 13,5
-ITM item_redKey 13,4
-ITM item_defGem 11,4
-ITM item_defGem 6,5
-ITM item_defGem 11,5
-ITM item_defGem 11,6
-ITM item_atkGem 10,4
-ITM item_atkGem 10,5
-ITM item_atkGem 10,6
-ITM item_atkGem 6,14
-ITM item_healBottle 9,12
-ITM item_healBottle 9,13
-ITM item_healBottle 9,14
-ITM item_bigHealBottle 8,5
-ITM item_bigHealBottle 8,12
-ITM item_bigHealBottle 8,13
-ITM item_bigHealBottle 8,14
-EXT 4,4 room_floor1 5,4 DLG fun_upstair
-EXT 4,14 room_floor3 5,14 DLG fun_downstair
-PAL 0
-
-# generated from TowerBitsyMapModel
-ROOM room_floor3
-UI_floor,UI_playerFloor_2,UI_playerFloor_1,UI_playerFloor_0,0,0,0,0,UI_Hp,UI_playerHp_5,UI_playerHp_4,UI_playerHp_3,UI_playerHp_2,UI_playerHp_1,UI_playerHp_0,0
-UI_level,UI_playerLevel_2,UI_playerLevel_1,UI_playerLevel_0,0,0,0,0,UI_Atk,UI_playerAtk_2,UI_playerAtk_1,UI_playerAtk_0,0,0,0,0
-UI_money,UI_playerMoney_5,UI_playerMoney_4,UI_playerMoney_3,UI_playerMoney_2,UI_playerMoney_1,UI_playerMoney_0,0,UI_Def,UI_playerDef_2,UI_playerDef_1,UI_playerDef_0,0,0,0,0
-0,0,0,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block
-UI_yellowKey,UI_playerYellowKey_1,UI_playerYellowKey_0,tile_block,0,0,0,tile_blockInner,0,0,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_block
-UI_blueKey,UI_playerBlueKey_1,UI_playerBlueKey_0,tile_block,0,0,0,tile_blockInner,0,0,0,tile_blockInner,0,0,0,tile_block
-UI_redKey,UI_playerRedKey_1,UI_playerRedKey_0,tile_block,0,0,0,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,0,tile_blockInner,0,tile_block
-tile_playerFaeryCross,0,0,tile_block,tile_blockInner,0,tile_blockInner,tile_blockInner,0,0,0,tile_blockInner,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,0,0,0,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,0,0,0,0,tile_blockInner,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,0,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,0,0,0,0,0,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,0,tile_block
-0,0,0,tile_block,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,0,0,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,tile_blockInner,0,0,0,0,tile_blockInner,0,0,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,tile_downstair,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,0,0,tile_blockInner,tile_upstair,tile_block
-0,0,0,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block
-NAME room_floor3
-ITM item_yellowKey 6,4
-ITM item_yellowKey 5,5
-ITM item_yellowKey 4,6
-ITM item_yellowKey 12,7
-ITM item_yellowKey 12,8
-ITM item_yellowKey 12,9
-ITM item_yellowKey 12,13
-ITM item_yellowKey 12,14
-ITM item_ironSword 4,4
-ITM item_defGem 10,13
-ITM item_atkGem 10,14
-ITM item_bigHealBottle 11,14
-EXT 4,14 room_floor2 4,13 DLG fun_upstair
-EXT 14,14 room_floor4 14,13 DLG fun_downstair
-PAL 0
-
-# generated from TowerBitsyMapModel
-ROOM room_floor4
-UI_floor,UI_playerFloor_2,UI_playerFloor_1,UI_playerFloor_0,0,0,0,0,UI_Hp,UI_playerHp_5,UI_playerHp_4,UI_playerHp_3,UI_playerHp_2,UI_playerHp_1,UI_playerHp_0,0
-UI_level,UI_playerLevel_2,UI_playerLevel_1,UI_playerLevel_0,0,0,0,0,UI_Atk,UI_playerAtk_2,UI_playerAtk_1,UI_playerAtk_0,0,0,0,0
-UI_money,UI_playerMoney_5,UI_playerMoney_4,UI_playerMoney_3,UI_playerMoney_2,UI_playerMoney_1,UI_playerMoney_0,0,UI_Def,UI_playerDef_2,UI_playerDef_1,UI_playerDef_0,0,0,0,0
-0,0,0,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block
-UI_yellowKey,UI_playerYellowKey_1,UI_playerYellowKey_0,tile_block,0,0,0,tile_blockInner,0,0,0,tile_blockInner,0,0,0,tile_block
-UI_blueKey,UI_playerBlueKey_1,UI_playerBlueKey_0,tile_block,0,tile_blockInner,0,tile_blockInner,0,0,0,tile_blockInner,0,tile_blockInner,0,tile_block
-UI_redKey,UI_playerRedKey_1,UI_playerRedKey_0,tile_block,0,tile_blockInner,0,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,0,tile_blockInner,0,tile_block
-tile_playerFaeryCross,0,0,tile_block,0,tile_blockInner,0,tile_blockInner,0,0,0,tile_blockInner,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,tile_blockInner,0,0,0,tile_blockInner,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,tile_blockInner,0,0,0,tile_blockInner,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,tile_blockInner,0,0,0,tile_blockInner,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,tile_blockInner,0,0,0,tile_blockInner,0,tile_blockInner,0,tile_block
-0,0,0,tile_block,tile_upstair,tile_blockInner,0,0,0,0,0,0,0,tile_blockInner,tile_downstair,tile_block
-0,0,0,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block
-NAME room_floor4
-ITM item_yellowKey 8,13
-ITM item_yellowKey 10,13
-ITM item_defGem 8,8
-ITM item_defGem 10,8
-ITM item_atkGem 8,11
-ITM item_atkGem 10,11
-ITM item_healBottle 6,8
-ITM item_healBottle 12,8
-ITM item_healBottle 6,9
-ITM item_healBottle 12,9
-EXT 14,14 room_floor3 14,13 DLG fun_upstair
-EXT 4,14 room_floor5 4,13 DLG fun_downstair
-PAL 0
-
-# generated from TowerBitsyMapModel
-ROOM room_floor5
-UI_floor,UI_playerFloor_2,UI_playerFloor_1,UI_playerFloor_0,0,0,0,0,UI_Hp,UI_playerHp_5,UI_playerHp_4,UI_playerHp_3,UI_playerHp_2,UI_playerHp_1,UI_playerHp_0,0
-UI_level,UI_playerLevel_2,UI_playerLevel_1,UI_playerLevel_0,0,0,0,0,UI_Atk,UI_playerAtk_2,UI_playerAtk_1,UI_playerAtk_0,0,0,0,0
-UI_money,UI_playerMoney_5,UI_playerMoney_4,UI_playerMoney_3,UI_playerMoney_2,UI_playerMoney_1,UI_playerMoney_0,0,UI_Def,UI_playerDef_2,UI_playerDef_1,UI_playerDef_0,0,0,0,0
-0,0,0,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block
-UI_yellowKey,UI_playerYellowKey_1,UI_playerYellowKey_0,tile_block,0,tile_blockInner,0,tile_blockInner,0,0,0,0,0,0,0,tile_block
-UI_blueKey,UI_playerBlueKey_1,UI_playerBlueKey_0,tile_block,0,tile_blockInner,0,tile_blockInner,0,0,0,0,0,0,0,tile_block
-UI_redKey,UI_playerRedKey_1,UI_playerRedKey_0,tile_block,0,tile_blockInner,0,tile_blockInner,0,0,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_block
-tile_playerFaeryCross,0,0,tile_block,0,0,0,tile_blockInner,0,0,tile_blockInner,0,0,0,0,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,0,0,0,tile_block
-0,0,0,tile_block,0,tile_blockInner,0,0,0,0,0,0,0,0,0,tile_block
-0,0,0,tile_block,0,tile_blockInner,tile_blockInner,0,tile_blockInner,tile_blockInner,tile_blockInner,tile_blockInner,0,0,0,tile_block
-0,0,0,tile_block,0,0,tile_blockInner,0,tile_blockInner,0,0,0,0,0,0,tile_block
-0,0,0,tile_block,tile_blockInner,tile_blockInner,tile_blockInner,0,tile_blockInner,0,tile_blockInner,0,tile_blockInner,0,tile_blockInner,tile_block
-0,0,0,tile_block,0,0,tile_blockInner,0,tile_blockInner,0,tile_blockInner,0,0,0,tile_blockInner,tile_block
-0,0,0,tile_block,tile_downstair,0,0,0,0,0,tile_blockInner,0,tile_blockInner,tile_upstair,tile_blockInner,tile_block
-0,0,0,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block,tile_block
-NAME room_floor5
-ITM item_yellowKey 13,4
-ITM item_yellowKey 14,5
-ITM item_yellowKey 11,14
-ITM item_blueKey 14,4
-ITM item_defGem 4,10
-ITM item_defGem 11,13
-ITM item_atkGem 6,5
-ITM item_atkGem 4,9
-ITM item_healBottle 6,4
-ITM item_bigHealBottle 8,4
-ITM item_ironShield 8,7
-EXT 4,14 room_floor4 4,13 DLG fun_upstair
-END dlg_end 13,14
+NAME room_test2
+EXT 9,14 room_test1 9,5 DLG fun_downstair
+END dlg_end 9,4
 PAL 0
 
 
-
-# generated from TowerUiModel
-TIL UI_playerMoney_0
-00111000
-01000100
-00001000
-00010000
-00100000
-00000000
-00100000
-00000001
-NAME UI_playerMoney_0
-
-# generated from TowerUiModel
-TIL UI_playerMoney_1
-00111000
-01000100
-00001000
-00010000
-00100000
-00000000
-00100000
-00000001
-NAME UI_playerMoney_1
-
-# generated from TowerUiModel
-TIL UI_playerMoney_2
-00111000
-01000100
-00001000
-00010000
-00100000
-00000000
-00100000
-00000001
-NAME UI_playerMoney_2
-
-# generated from TowerUiModel
-TIL UI_playerMoney_3
-00111000
-01000100
-00001000
-00010000
-00100000
-00000000
-00100000
-00000001
-NAME UI_playerMoney_3
-
-# generated from TowerUiModel
-TIL UI_playerMoney_4
-00111000
-01000100
-00001000
-00010000
-00100000
-00000000
-00100000
-00000001
-NAME UI_playerMoney_4
-
-# generated from TowerUiModel
-TIL UI_playerMoney_5
-00111000
-01000100
-00001000
-00010000
-00100000
-00000000
-00100000
-00000001
-NAME UI_playerMoney_5
 
 # generated from TowerUiModel
 TIL UI_playerAtk_0
@@ -342,6 +119,162 @@ TIL UI_playerAtk_2
 00100000
 00000001
 NAME UI_playerAtk_2
+
+# generated from TowerUiModel
+TIL UI_playerBlueKey_0
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerBlueKey_0
+
+# generated from TowerUiModel
+TIL UI_playerBlueKey_1
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerBlueKey_1
+
+# generated from TowerUiModel
+TIL UI_playerDef_0
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerDef_0
+
+# generated from TowerUiModel
+TIL UI_playerDef_1
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerDef_1
+
+# generated from TowerUiModel
+TIL UI_playerDef_2
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerDef_2
+
+# generated from TowerUiModel
+TIL UI_playerExp_0
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerExp_0
+
+# generated from TowerUiModel
+TIL UI_playerExp_1
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerExp_1
+
+# generated from TowerUiModel
+TIL UI_playerExp_2
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerExp_2
+
+# generated from TowerUiModel
+TIL UI_playerExp_3
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerExp_3
+
+# generated from TowerUiModel
+TIL UI_playerExp_4
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerExp_4
+
+# generated from TowerUiModel
+TIL UI_playerFloor_0
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerFloor_0
+
+# generated from TowerUiModel
+TIL UI_playerFloor_1
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerFloor_1
+
+# generated from TowerUiModel
+TIL UI_playerFloor_2
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerFloor_2
 
 # generated from TowerUiModel
 TIL UI_playerHp_0
@@ -404,90 +337,6 @@ TIL UI_playerHp_4
 NAME UI_playerHp_4
 
 # generated from TowerUiModel
-TIL UI_playerHp_5
-00111000
-01000100
-00001000
-00010000
-00100000
-00000000
-00100000
-00000001
-NAME UI_playerHp_5
-
-# generated from TowerUiModel
-TIL UI_playerFloor_0
-00111000
-01000100
-00001000
-00010000
-00100000
-00000000
-00100000
-00000001
-NAME UI_playerFloor_0
-
-# generated from TowerUiModel
-TIL UI_playerFloor_1
-00111000
-01000100
-00001000
-00010000
-00100000
-00000000
-00100000
-00000001
-NAME UI_playerFloor_1
-
-# generated from TowerUiModel
-TIL UI_playerFloor_2
-00111000
-01000100
-00001000
-00010000
-00100000
-00000000
-00100000
-00000001
-NAME UI_playerFloor_2
-
-# generated from TowerUiModel
-TIL UI_playerDef_0
-00111000
-01000100
-00001000
-00010000
-00100000
-00000000
-00100000
-00000001
-NAME UI_playerDef_0
-
-# generated from TowerUiModel
-TIL UI_playerDef_1
-00111000
-01000100
-00001000
-00010000
-00100000
-00000000
-00100000
-00000001
-NAME UI_playerDef_1
-
-# generated from TowerUiModel
-TIL UI_playerDef_2
-00111000
-01000100
-00001000
-00010000
-00100000
-00000000
-00100000
-00000001
-NAME UI_playerDef_2
-
-# generated from TowerUiModel
 TIL UI_playerLevel_0
 00111000
 01000100
@@ -512,7 +361,7 @@ TIL UI_playerLevel_1
 NAME UI_playerLevel_1
 
 # generated from TowerUiModel
-TIL UI_playerLevel_2
+TIL UI_playerMoney_0
 00111000
 01000100
 00001000
@@ -521,10 +370,10 @@ TIL UI_playerLevel_2
 00000000
 00100000
 00000001
-NAME UI_playerLevel_2
+NAME UI_playerMoney_0
 
 # generated from TowerUiModel
-TIL UI_playerBlueKey_0
+TIL UI_playerMoney_1
 00111000
 01000100
 00001000
@@ -533,10 +382,10 @@ TIL UI_playerBlueKey_0
 00000000
 00100000
 00000001
-NAME UI_playerBlueKey_0
+NAME UI_playerMoney_1
 
 # generated from TowerUiModel
-TIL UI_playerBlueKey_1
+TIL UI_playerMoney_2
 00111000
 01000100
 00001000
@@ -545,7 +394,31 @@ TIL UI_playerBlueKey_1
 00000000
 00100000
 00000001
-NAME UI_playerBlueKey_1
+NAME UI_playerMoney_2
+
+# generated from TowerUiModel
+TIL UI_playerMoney_3
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerMoney_3
+
+# generated from TowerUiModel
+TIL UI_playerMoney_4
+00111000
+01000100
+00001000
+00010000
+00100000
+00000000
+00100000
+00000001
+NAME UI_playerMoney_4
 
 # generated from TowerUiModel
 TIL UI_playerRedKey_0
@@ -720,7 +593,7 @@ TIL source_char_9
 00000000
 NAME source_char_9
 
-TIL UI_yellowKey 
+TIL UI_yellowKey
 00000000
 00011100
 00010100
@@ -742,7 +615,7 @@ TIL UI_blueKey
 00011000
 NAME UI_blueKey
 
-TIL UI_redKey   
+TIL UI_redKey
 00000000
 00111110
 00100010
@@ -819,6 +692,17 @@ TIL UI_level
 00000000
 NAME UI_level
 
+TIL UI_exp
+11111110
+10000000
+10000000
+11111000
+10000000
+10000000
+11111110
+00000000
+NAME UI_exp
+
 TIL tile_block
 11111111
 10000001
@@ -848,10 +732,10 @@ TIL tile_downstair
 00000000
 11100000
 11100000
-11111000
-11111000
-11111110
-11111110
+11011000
+11011000
+10001110
+11011110
 NAME tile_downstair
 
 TIL tile_upstair
@@ -859,10 +743,10 @@ TIL tile_upstair
 00000000
 00000111
 00000111
-00011111
-00011111
-01111111
-01111111
+00011011
+00010001
+01111011
+01111011
 NAME tile_upstair
 
 TIL tile_playerHasFaeryCross
@@ -895,20 +779,8 @@ TIL source_playerHasFaeryCross
 00011000
 00011000
 00011000
-00000000 
-NAME source_playerHasFaeryCross
-
-ITM item_faeryCross
 00000000
-00011000
-00011000
-01101110
-00011000
-00011000
-00011000
-00000000   
-NAME item_faeryCross
-DLG dlg_faeryCross
+NAME source_playerHasFaeryCross
 
 ITM item_yellowKey
 00000000
@@ -934,18 +806,6 @@ ITM item_blueKey
 NAME item_blueKey
 DLG dlg_blueKey
 
-ITM item_ironSword
-00000000
-00011000
-00100100
-00100100
-00100100
-00100100
-01111110
-00011000
-NAME item_ironSword
-DLG dlg_ironSword
-
 ITM item_redKey
 00000000
 00111110
@@ -969,18 +829,6 @@ ITM item_defGem
 01111100
 NAME item_defGem
 DLG dlg_defGem
-
-ITM item_steelSword
-00000000
-00011000
-00100100
-00100100
-00100100
-00100100
-01111110
-00011000
-NAME item_steelSword
-DLG dlg_steelSword
 
 ITM item_atkGem
 00010000
@@ -1006,18 +854,6 @@ ITM item_healBottle
 NAME item_healBottle
 DLG dlg_healBottle
 
-ITM item_holySword
-00000000
-00011000
-00100100
-00100100
-00100100
-00100100
-01111110
-00011000    
-NAME item_holySword
-DLG dlg_holySword
-
 ITM item_bigHealBottle
 00000000
 00011000
@@ -1029,6 +865,150 @@ ITM item_bigHealBottle
 00111100
 NAME item_bigHealBottle
 DLG dlg_bigHealBottle
+
+ITM item_smallFeather
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+NAME item_smallFeather
+DLG dlg_smallFeather
+
+ITM item_bigFeather
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+NAME item_bigFeather
+DLG dlg_bigFeather
+
+ITM item_faeryCross
+00000000
+00011000
+00011000
+01101110
+00011000
+00011000
+00011000
+00000000
+NAME item_faeryCross
+DLG dlg_faeryCross
+
+ITM item_holyWater
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+NAME item_holyWater
+DLG dlg_holyWater
+
+ITM item_holyLight
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+NAME item_holyLight
+DLG dlg_holyLight
+
+ITM item_compass
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+NAME item_compass
+DLG dlg_compass
+
+ITM item_keyBox
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+NAME item_keyBox
+DLG dlg_keyBox
+
+ITM item_hammer
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+NAME item_hammer
+DLG dlg_hammer
+
+ITM item_gold
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+NAME item_gold
+DLG dlg_gold
+
+ITM item_ironSword
+00000000
+00011000
+00100100
+00100100
+00100100
+00100100
+01111110
+00011000
+NAME item_ironSword
+DLG dlg_ironSword
+
+ITM item_steelSword
+00000000
+00011000
+00100100
+00100100
+00100100
+00100100
+01111110
+00011000
+NAME item_steelSword
+DLG dlg_steelSword
+
+ITM item_holySword
+00000000
+00011000
+00100100
+00100100
+00100100
+00100100
+01111110
+00011000
+NAME item_holySword
+DLG dlg_holySword
 
 ITM item_ironShield
 00000000
@@ -1066,10 +1046,47 @@ ITM item_holyShield
 NAME item_holyShield
 DLG dlg_holyShield
 
+ITM item_iceWand
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+NAME item_iceWand
+DLG dlg_iceWand
+
+ITM item_fireWand
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+NAME item_fireWand
+DLG dlg_fireWand
+
+ITM item_heartWand
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+NAME item_heartWand
+DLG dlg_heartWand
+
 
 
 # ------ file constSpritePart.txt ------
 
+# 玩家。NPC 的 SPR 由 BitsyCodeFactoryData.yml 的 npcConfigs 生成到 dynamic_spritePart。
 SPR A
 00011000
 00011000
@@ -1088,39 +1105,56 @@ SPR A
 10111101
 00100100
 00110110
-POS room_floor0 9,13
+POS room_test1 9,13
 ITM item_yellowKey 1
 ITM item_blueKey 1
 ITM item_redKey 1
 
 
-SPR spr_starterFaery
-00011000
-00011000
-00011000
-00111100
-01111110
-10111101
-00100100
-01101100
-POS room_floor0 9,12
-DLG dlg_starterFaery
 
-SPR spr_tradeFaery
-00011000
-00011000
-00011000
+# generated from TowerBitsyNpcModel
+SPR spr_starterFaery
+00000000
+00000000
+01010001
+01110001
+01110010
+01111100
 00111100
-01111110
-10111101
 00100100
-00110110
+POS room_test2 7,6
+DLG dlg_starterFaery
+COL 4
+
+# generated from TowerBitsyNpcModel
+SPR spr_tradeFaery
+00000000
+00000000
+01010001
+01110001
+01110010
+01111100
+00111100
+00100100
 # lazy draw
-# POS room_floor0 8,12
 DLG dlg_tradeFaery
 
+# generated from TowerBitsyNpcModel
+SPR spr_the22FFairy
+00000000
+00000000
+01010001
+01110001
+01110010
+01111100
+00111100
+00100100
+POS room_test2 6,9
+DLG dlg_the22FFairy
+
+# generated from TowerBitsyNpcModel
 SPR spr_the5FElder
-00011000
+10011000
 00011000
 00011000
 00111100
@@ -1128,12 +1162,12 @@ SPR spr_the5FElder
 10111101
 00100100
 00110110
-# lazy draw
-# POS room_floor5 5,11
+POS room_test2 5,7
 DLG dlg_the5FElder
 
-SPR spr_the5FMerchant
-00011000
+# generated from TowerBitsyNpcModel
+SPR spr_the2FElder
+10011000
 00011000
 00011000
 00111100
@@ -1141,10 +1175,101 @@ SPR spr_the5FMerchant
 10111101
 00100100
 00110110
-# lazy draw
-# POS ▷the5FMerchant_roomId◁ ▷the5FMerchant_x◁,▷the5FMerchant_y◁
+POS room_test2 4,9
+DLG dlg_the2FElder
+
+# generated from TowerBitsyNpcModel
+SPR spr_the13FElder
+10011000
+00011000
+00011000
+00111100
+01111110
+10111101
+00100100
+00110110
+POS room_test2 4,8
+DLG dlg_the13FElder
+
+# generated from TowerBitsyNpcModel
+SPR spr_the15FElder
+10011000
+00011000
+00011000
+00111100
+01111110
+10111101
+00100100
+00110110
+POS room_test2 7,8
+DLG dlg_the15FElder
+
+# generated from TowerBitsyNpcModel
+SPR spr_the16FElder
+10011000
+00011000
+00011000
+00111100
+01111110
+10111101
+00100100
+00110110
+POS room_test2 9,8
+DLG dlg_the16FElder
+
+# generated from TowerBitsyNpcModel
+SPR spr_the5FMerchant
+00011003
+00011000
+00011000
+00111100
+01111110
+10111101
+00100100
+00110110
+POS room_test2 6,7
 DLG dlg_the5FMerchant
 
+# generated from TowerBitsyNpcModel
+SPR spr_the2FMerchant
+00011003
+00011000
+00011000
+00111100
+01111110
+10111101
+00100100
+00110110
+POS room_test2 5,9
+DLG dlg_the2FMerchant
+
+# generated from TowerBitsyNpcModel
+SPR spr_the12FMerchant
+00011003
+00011000
+00011000
+00111100
+01111110
+10111101
+00100100
+00110110
+POS room_test2 5,8
+DLG dlg_the12FMerchant
+
+# generated from TowerBitsyNpcModel
+SPR spr_the15FMerchant
+00011003
+00011000
+00011000
+00111100
+01111110
+10111101
+00100100
+00110110
+POS room_test2 8,8
+DLG dlg_the15FMerchant
+
+# generated from TowerBitsyNpcModel
 SPR spr_the3FShopL
 00000000
 00001111
@@ -1154,9 +1279,10 @@ SPR spr_the3FShopL
 00100000
 00100000
 00111111
-POS room_floor3 8,4
+POS room_test2 4,6
 DLG dlg_the3FShop
 
+# generated from TowerBitsyNpcModel
 SPR spr_the3FShopM
 00000000
 11111111
@@ -1166,9 +1292,10 @@ SPR spr_the3FShopM
 00100100
 00100100
 11111111
-POS room_floor3 9,4
+POS room_test2 5,6
 DLG dlg_the3FShop
 
+# generated from TowerBitsyNpcModel
 SPR spr_the3FShopR
 00000000
 11110000
@@ -1178,2093 +1305,73 @@ SPR spr_the3FShopR
 00000100
 00000100
 11111100
-POS room_floor3 10,4
+POS room_test2 6,6
 DLG dlg_the3FShop
 
-# generated from TowerBitsyMonsterModel
-SPR spr_greenSlime_floor1_3_0
-00000000
-00000000
-00111000
-01000100
-10000010
-10101010
-10000010
-01111100
->
-00000000
-00000000
-00000000
-01111100
-10000010
-10101010
-10000010
-01111100
-NAME spr_greenSlime_floor1_3_0
-DLG dlg_greenSlime_floor1_3_0_instance
-POS room_floor1 7,4
-
-# generated from TowerBitsyMonsterModel
-SPR spr_greenSlime_floor1_5_0
-00000000
-00000000
-00111000
-01000100
-10000010
-10101010
-10000010
-01111100
->
-00000000
-00000000
-00000000
-01111100
-10000010
-10101010
-10000010
-01111100
-NAME spr_greenSlime_floor1_5_0
-DLG dlg_greenSlime_floor1_5_0_instance
-POS room_floor1 9,4
-
-# generated from TowerBitsyMonsterModel
-SPR spr_greenSlime_floor1_7_5
-00000000
-00000000
-00111000
-01000100
-10000010
-10101010
-10000010
-01111100
->
-00000000
-00000000
-00000000
-01111100
-10000010
-10101010
-10000010
-01111100
-NAME spr_greenSlime_floor1_7_5
-DLG dlg_greenSlime_floor1_7_5_instance
-POS room_floor1 11,9
-
-# generated from TowerBitsyMonsterModel
-SPR spr_greenSlime_floor3_0_5
-00000000
-00000000
-00111000
-01000100
-10000010
-10101010
-10000010
-01111100
->
-00000000
-00000000
-00000000
-01111100
-10000010
-10101010
-10000010
-01111100
-NAME spr_greenSlime_floor3_0_5
-DLG dlg_greenSlime_floor3_0_5_instance
-POS room_floor3 4,9
-
-# generated from TowerBitsyMonsterModel
-SPR spr_greenSlime_floor3_0_6
-00000000
-00000000
-00111000
-01000100
-10000010
-10101010
-10000010
-01111100
->
-00000000
-00000000
-00000000
-01111100
-10000010
-10101010
-10000010
-01111100
-NAME spr_greenSlime_floor3_0_6
-DLG dlg_greenSlime_floor3_0_6_instance
-POS room_floor3 4,10
-
-# generated from TowerBitsyMonsterModel
-SPR spr_redSlime_floor1_4_0
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-10000001
-01111110
->
-00000000
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-01111110
-NAME spr_redSlime_floor1_4_0
-DLG dlg_redSlime_floor1_4_0_instance
-POS room_floor1 8,4
-
-# generated from TowerBitsyMonsterModel
-SPR spr_redSlime_floor3_1_0
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-10000001
-01111110
->
-00000000
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-01111110
-NAME spr_redSlime_floor3_1_0
-DLG dlg_redSlime_floor3_1_0_instance
-POS room_floor3 5,4
-
-# generated from TowerBitsyMonsterModel
-SPR spr_redSlime_floor3_0_1
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-10000001
-01111110
->
-00000000
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-01111110
-NAME spr_redSlime_floor3_0_1
-DLG dlg_redSlime_floor3_0_1_instance
-POS room_floor3 4,5
-
-# generated from TowerBitsyMonsterModel
-SPR spr_redSlime_floor3_10_3
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-10000001
-01111110
->
-00000000
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-01111110
-NAME spr_redSlime_floor3_10_3
-DLG dlg_redSlime_floor3_10_3_instance
-POS room_floor3 14,7
-
-# generated from TowerBitsyMonsterModel
-SPR spr_redSlime_floor3_4_5
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-10000001
-01111110
->
-00000000
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-01111110
-NAME spr_redSlime_floor3_4_5
-DLG dlg_redSlime_floor3_4_5_instance
-POS room_floor3 8,9
-
-# generated from TowerBitsyMonsterModel
-SPR spr_redSlime_floor3_10_5
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-10000001
-01111110
->
-00000000
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-01111110
-NAME spr_redSlime_floor3_10_5
-DLG dlg_redSlime_floor3_10_5_instance
-POS room_floor3 14,9
-
-# generated from TowerBitsyMonsterModel
-SPR spr_redSlime_floor3_6_8
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-10000001
-01111110
->
-00000000
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-01111110
-NAME spr_redSlime_floor3_6_8
-DLG dlg_redSlime_floor3_6_8_instance
-POS room_floor3 10,12
-
-# generated from TowerBitsyMonsterModel
-SPR spr_redSlime_floor3_8_8
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-10000001
-01111110
->
-00000000
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-01111110
-NAME spr_redSlime_floor3_8_8
-DLG dlg_redSlime_floor3_8_8_instance
-POS room_floor3 12,12
-
-# generated from TowerBitsyMonsterModel
-SPR spr_redSlime_floor4_0_6
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-10000001
-01111110
->
-00000000
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-01111110
-NAME spr_redSlime_floor4_0_6
-DLG dlg_redSlime_floor4_0_6_instance
-POS room_floor4 4,10
-
-# generated from TowerBitsyMonsterModel
-SPR spr_redSlime_floor4_10_6
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-10000001
-01111110
->
-00000000
-00000000
-00111100
-01000010
-10000001
-10100101
-10000001
-01111110
-NAME spr_redSlime_floor4_10_6
-DLG dlg_redSlime_floor4_10_6_instance
-POS room_floor4 14,10
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor1_8_5
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor1_8_5
-DLG dlg_smallBat_floor1_8_5_instance
-POS room_floor1 12,9
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor3_9_1
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor3_9_1
-DLG dlg_smallBat_floor3_9_1_instance
-POS room_floor3 13,5
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor3_10_4
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor3_10_4
-DLG dlg_smallBat_floor3_10_4_instance
-POS room_floor3 14,8
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor3_3_5
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor3_3_5
-DLG dlg_smallBat_floor3_3_5_instance
-POS room_floor3 7,9
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor3_5_5
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor3_5_5
-DLG dlg_smallBat_floor3_5_5_instance
-POS room_floor3 9,9
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor3_4_8
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor3_4_8
-DLG dlg_smallBat_floor3_4_8_instance
-POS room_floor3 8,12
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor3_7_9
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor3_7_9
-DLG dlg_smallBat_floor3_7_9_instance
-POS room_floor3 11,13
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor4_0_4
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor4_0_4
-DLG dlg_smallBat_floor4_0_4_instance
-POS room_floor4 4,8
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor4_10_4
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor4_10_4
-DLG dlg_smallBat_floor4_10_4_instance
-POS room_floor4 14,8
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor4_0_5
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor4_0_5
-DLG dlg_smallBat_floor4_0_5_instance
-POS room_floor4 4,9
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor4_10_5
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor4_10_5
-DLG dlg_smallBat_floor4_10_5_instance
-POS room_floor4 14,9
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor5_5_5
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor5_5_5
-DLG dlg_smallBat_floor5_5_5_instance
-POS room_floor5 9,9
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor5_3_8
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor5_3_8
-DLG dlg_smallBat_floor5_3_8_instance
-POS room_floor5 7,12
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor5_5_9
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor5_5_9
-DLG dlg_smallBat_floor5_5_9_instance
-POS room_floor5 9,13
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallBat_floor5_2_10
-00000000
-00000000
-00101000
-00010000
-00111000
-01010100
-10000010
-00000000
->
-00000000
-00000000
-10101010
-10010010
-01111100
-00010000
-00000000
-00000000
-NAME spr_smallBat_floor5_2_10
-DLG dlg_smallBat_floor5_2_10_instance
-POS room_floor5 6,14
-
-# generated from TowerBitsyMonsterModel
-SPR spr_blackSlime_floor1_8_4
-00000000
-00111100
-01111110
-11111111
-11011011
-11111111
-11111111
-01111110
->
-00000000
-00000000
-00111100
-01111110
-11111111
-11011011
-11111111
-01111110
-NAME spr_blackSlime_floor1_8_4
-DLG dlg_blackSlime_floor1_8_4_instance
-POS room_floor1 12,8
-
-# generated from TowerBitsyMonsterModel
-SPR spr_blackSlime_floor4_1_0
-00000000
-00111100
-01111110
-11111111
-11011011
-11111111
-11111111
-01111110
->
-00000000
-00000000
-00111100
-01111110
-11111111
-11011011
-11111111
-01111110
-NAME spr_blackSlime_floor4_1_0
-DLG dlg_blackSlime_floor4_1_0_instance
-POS room_floor4 5,4
-
-# generated from TowerBitsyMonsterModel
-SPR spr_blackSlime_floor4_9_0
-00000000
-00111100
-01111110
-11111111
-11011011
-11111111
-11111111
-01111110
->
-00000000
-00000000
-00111100
-01111110
-11111111
-11011011
-11111111
-01111110
-NAME spr_blackSlime_floor4_9_0
-DLG dlg_blackSlime_floor4_9_0_instance
-POS room_floor4 13,4
-
-# generated from TowerBitsyMonsterModel
-SPR spr_blackSlime_floor4_3_10
-00000000
-00111100
-01111110
-11111111
-11011011
-11111111
-11111111
-01111110
->
-00000000
-00000000
-00111100
-01111110
-11111111
-11011011
-11111111
-01111110
-NAME spr_blackSlime_floor4_3_10
-DLG dlg_blackSlime_floor4_3_10_instance
-POS room_floor4 7,14
-
-# generated from TowerBitsyMonsterModel
-SPR spr_blackSlime_floor4_7_10
-00000000
-00111100
-01111110
-11111111
-11011011
-11111111
-11111111
-01111110
->
-00000000
-00000000
-00111100
-01111110
-11111111
-11011011
-11111111
-01111110
-NAME spr_blackSlime_floor4_7_10
-DLG dlg_blackSlime_floor4_7_10_instance
-POS room_floor4 11,14
-
-# generated from TowerBitsyMonsterModel
-SPR spr_blackSlime_floor5_3_6
-00000000
-00111100
-01111110
-11111111
-11011011
-11111111
-11111111
-01111110
->
-00000000
-00000000
-00111100
-01111110
-11111111
-11011011
-11111111
-01111110
-NAME spr_blackSlime_floor5_3_6
-DLG dlg_blackSlime_floor5_3_6_instance
-POS room_floor5 7,10
-
-# generated from TowerBitsyMonsterModel
-SPR spr_blackSlime_floor5_3_7
-00000000
-00111100
-01111110
-11111111
-11011011
-11111111
-11111111
-01111110
->
-00000000
-00000000
-00111100
-01111110
-11111111
-11011011
-11111111
-01111110
-NAME spr_blackSlime_floor5_3_7
-DLG dlg_blackSlime_floor5_3_7_instance
-POS room_floor5 7,11
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallSkeleton_floor1_2_2
-00111000
-01010000
-01111000
-00111000
-00010000
-00101000
-01010100
-00100000
->
-00111000
-01010000
-01111000
-00111000
-00010000
-00101000
-01010100
-00001000
-NAME spr_smallSkeleton_floor1_2_2
-DLG dlg_smallSkeleton_floor1_2_2_instance
-POS room_floor1 6,6
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallSkeleton_floor1_1_3
-00111000
-01010000
-01111000
-00111000
-00010000
-00101000
-01010100
-00100000
->
-00111000
-01010000
-01111000
-00111000
-00010000
-00101000
-01010100
-00001000
-NAME spr_smallSkeleton_floor1_1_3
-DLG dlg_smallSkeleton_floor1_1_3_instance
-POS room_floor1 5,7
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallSkeleton_floor3_1_2
-00111000
-01010000
-01111000
-00111000
-00010000
-00101000
-01010100
-00100000
->
-00111000
-01010000
-01111000
-00111000
-00010000
-00101000
-01010100
-00001000
-NAME spr_smallSkeleton_floor3_1_2
-DLG dlg_smallSkeleton_floor3_1_2_instance
-POS room_floor3 5,6
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallSkeleton_floor3_5_3
-00111000
-01010000
-01111000
-00111000
-00010000
-00101000
-01010100
-00100000
->
-00111000
-01010000
-01111000
-00111000
-00010000
-00101000
-01010100
-00001000
-NAME spr_smallSkeleton_floor3_5_3
-DLG dlg_smallSkeleton_floor3_5_3_instance
-POS room_floor3 9,7
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallSkeleton_floor4_2_3
-00111000
-01010000
-01111000
-00111000
-00010000
-00101000
-01010100
-00100000
->
-00111000
-01010000
-01111000
-00111000
-00010000
-00101000
-01010100
-00001000
-NAME spr_smallSkeleton_floor4_2_3
-DLG dlg_smallSkeleton_floor4_2_3_instance
-POS room_floor4 6,7
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallSkeleton_floor4_8_3
-00111000
-01010000
-01111000
-00111000
-00010000
-00101000
-01010100
-00100000
->
-00111000
-01010000
-01111000
-00111000
-00010000
-00101000
-01010100
-00001000
-NAME spr_smallSkeleton_floor4_8_3
-DLG dlg_smallSkeleton_floor4_8_3_instance
-POS room_floor4 12,7
-
-# generated from TowerBitsyMonsterModel
-SPR spr_smallSkeleton_floor5_6_5
-00111000
-01010000
-01111000
-00111000
-00010000
-00101000
-01010100
-00100000
->
-00111000
-01010000
-01111000
-00111000
-00010000
-00101000
-01010100
-00001000
-NAME spr_smallSkeleton_floor5_6_5
-DLG dlg_smallSkeleton_floor5_6_5_instance
-POS room_floor5 10,9
-
-# generated from TowerBitsyMonsterModel
-SPR spr_skeletonSoldier_floor1_1_5
-00111000
-01010000
-01111000
-00111010
-00010010
-00101010
-01010110
-00100010
->
-00111000
-01010000
-01111000
-00111010
-00010010
-00101010
-01010110
-00001010
-NAME spr_skeletonSoldier_floor1_1_5
-DLG dlg_skeletonSoldier_floor1_1_5_instance
-POS room_floor1 5,9
-
-# generated from TowerBitsyMonsterModel
-SPR spr_skeletonSoldier_floor1_1_8
-00111000
-01010000
-01111000
-00111010
-00010010
-00101010
-01010110
-00100010
->
-00111000
-01010000
-01111000
-00111010
-00010010
-00101010
-01010110
-00001010
-NAME spr_skeletonSoldier_floor1_1_8
-DLG dlg_skeletonSoldier_floor1_1_8_instance
-POS room_floor1 5,12
-
-# generated from TowerBitsyMonsterModel
-SPR spr_skeletonSoldier_floor5_4_2
-00111000
-01010000
-01111000
-00111010
-00010010
-00101010
-01010110
-00100010
->
-00111000
-01010000
-01111000
-00111010
-00010010
-00101010
-01010110
-00001010
-NAME spr_skeletonSoldier_floor5_4_2
-DLG dlg_skeletonSoldier_floor5_4_2_instance
-POS room_floor5 8,6
-
-# generated from TowerBitsyMonsterModel
-SPR spr_skeletonSoldier_floor5_5_3
-00111000
-01010000
-01111000
-00111010
-00010010
-00101010
-01010110
-00100010
->
-00111000
-01010000
-01111000
-00111010
-00010010
-00101010
-01010110
-00001010
-NAME spr_skeletonSoldier_floor5_5_3
-DLG dlg_skeletonSoldier_floor5_5_3_instance
-POS room_floor5 9,7
-
-# generated from TowerBitsyMonsterModel
-SPR spr_skeletonSoldier_floor5_9_3
-00111000
-01010000
-01111000
-00111010
-00010010
-00101010
-01010110
-00100010
->
-00111000
-01010000
-01111000
-00111010
-00010010
-00101010
-01010110
-00001010
-NAME spr_skeletonSoldier_floor5_9_3
-DLG dlg_skeletonSoldier_floor5_9_3_instance
-POS room_floor5 13,7
-
-# generated from TowerBitsyMonsterModel
-SPR spr_skeletonSoldier_floor5_10_4
-00111000
-01010000
-01111000
-00111010
-00010010
-00101010
-01010110
-00100010
->
-00111000
-01010000
-01111000
-00111010
-00010010
-00101010
-01010110
-00001010
-NAME spr_skeletonSoldier_floor5_10_4
-DLG dlg_skeletonSoldier_floor5_10_4_instance
-POS room_floor5 14,8
-
-# generated from TowerBitsyMonsterModel
-SPR spr_beastMonster_floor1_9_9
-00000000
-01100110
-00111100
-00101000
-00011100
-00111110
-01011000
-00001000
->
-00000000
-01100110
-00111100
-00101000
-00011100
-01111100
-00011010
-00010000
-NAME spr_beastMonster_floor1_9_9
-DLG dlg_beastMonster_floor1_9_9_instance
-POS room_floor1 13,13
-
-# generated from TowerBitsyMonsterModel
-SPR spr_beastMonster_floor4_4_6
-00000000
-01100110
-00111100
-00101000
-00011100
-00111110
-01011000
-00001000
->
-00000000
-01100110
-00111100
-00101000
-00011100
-01111100
-00011010
-00010000
-NAME spr_beastMonster_floor4_4_6
-DLG dlg_beastMonster_floor4_4_6_instance
-POS room_floor4 8,10
-
-# generated from TowerBitsyMonsterModel
-SPR spr_beastMonster_floor4_6_6
-00000000
-01100110
-00111100
-00101000
-00011100
-00111110
-01011000
-00001000
->
-00000000
-01100110
-00111100
-00101000
-00011100
-01111100
-00011010
-00010000
-NAME spr_beastMonster_floor4_6_6
-DLG dlg_beastMonster_floor4_6_6_instance
-POS room_floor4 10,10
-
-# generated from TowerBitsyMonsterModel
-SPR spr_beastMonster_floor4_5_7
-00000000
-01100110
-00111100
-00101000
-00011100
-00111110
-01011000
-00001000
->
-00000000
-01100110
-00111100
-00101000
-00011100
-01111100
-00011010
-00010000
-NAME spr_beastMonster_floor4_5_7
-DLG dlg_beastMonster_floor4_5_7_instance
-POS room_floor4 9,11
-
-# generated from TowerBitsyMonsterModel
-SPR spr_beastMonster_floor5_8_3
-00000000
-01100110
-00111100
-00101000
-00011100
-00111110
-01011000
-00001000
->
-00000000
-01100110
-00111100
-00101000
-00011100
-01111100
-00011010
-00010000
-NAME spr_beastMonster_floor5_8_3
-DLG dlg_beastMonster_floor5_8_3_instance
-POS room_floor5 12,7
-
-# generated from TowerBitsyMonsterModel
-SPR spr_beastMonster_floor5_8_7
-00000000
-01100110
-00111100
-00101000
-00011100
-00111110
-01011000
-00001000
->
-00000000
-01100110
-00111100
-00101000
-00011100
-01111100
-00011010
-00010000
-NAME spr_beastMonster_floor5_8_7
-DLG dlg_beastMonster_floor5_8_7_instance
-POS room_floor5 12,11
-
-# generated from TowerBitsyMonsterModel
-SPR spr_juniorGuard_floor4_5_6
-00000000
-01100110
-00111100
-00101001
-00011101
+# generated from TowerBitsyNpcModel
+SPR spr_the11FShopL
+00000000
+00001111
+00011111
 00111111
-01011001
-00001000
->
-00000000
-01100110
-00111100
-00101000
-00011101
-01111101
-00011011
-00010001
-NAME spr_juniorGuard_floor4_5_6
-DLG dlg_juniorGuard_floor4_5_6_instance
-POS room_floor4 9,10
-
-# generated from TowerBitsyMonsterModel
-SPR spr_juniorGuard_floor5_9_7
-00000000
-01100110
-00111100
-00101001
-00011101
+01111111
+00100000
+00100000
 00111111
-01011001
-00001000
->
-00000000
-01100110
-00111100
-00101000
-00011101
-01111101
-00011011
-00010001
-NAME spr_juniorGuard_floor5_9_7
-DLG dlg_juniorGuard_floor5_9_7_instance
-POS room_floor5 13,11
+POS room_test2 7,7
+DLG dlg_the11FShop
 
-# generated from TowerBitsyMonsterModel
-SPR spr_largeBat_floor4_4_3
+# generated from TowerBitsyNpcModel
+SPR spr_the11FShopM
 00000000
-00100100
-00011000
-00011000
-00100100
-01000010
-11000011
-00000000
->
-00000000
-10000001
-10100101
-11011011
-01111110
-00011000
-00000000
-00000000
-NAME spr_largeBat_floor4_4_3
-DLG dlg_largeBat_floor4_4_3_instance
-POS room_floor4 8,7
-
-# generated from TowerBitsyMonsterModel
-SPR spr_largeBat_floor4_6_3
-00000000
-00100100
-00011000
-00011000
-00100100
-01000010
-11000011
-00000000
->
-00000000
-10000001
-10100101
-11011011
-01111110
-00011000
-00000000
-00000000
-NAME spr_largeBat_floor4_6_3
-DLG dlg_largeBat_floor4_6_3_instance
-POS room_floor4 10,7
-
-# generated from TowerBitsyMonsterModel
-SPR spr_largeBat_floor4_5_4
-00000000
-00100100
-00011000
-00011000
-00100100
-01000010
-11000011
-00000000
->
-00000000
-10000001
-10100101
-11011011
-01111110
-00011000
-00000000
-00000000
-NAME spr_largeBat_floor4_5_4
-DLG dlg_largeBat_floor4_5_4_instance
-POS room_floor4 9,8
-
-# generated from TowerBitsyMonsterModel
-SPR spr_largeBat_floor5_0_2
-00000000
-00100100
-00011000
-00011000
-00100100
-01000010
-11000011
-00000000
->
-00000000
-10000001
-10100101
-11011011
-01111110
-00011000
-00000000
-00000000
-NAME spr_largeBat_floor5_0_2
-DLG dlg_largeBat_floor5_0_2_instance
-POS room_floor5 4,6
-
-# generated from TowerBitsyMonsterModel
-SPR spr_largeBat_floor5_0_4
-00000000
-00100100
-00011000
-00011000
-00100100
-01000010
-11000011
-00000000
->
-00000000
-10000001
-10100101
-11011011
-01111110
-00011000
-00000000
-00000000
-NAME spr_largeBat_floor5_0_4
-DLG dlg_largeBat_floor5_0_4_instance
-POS room_floor5 4,8
-
-# generated from TowerBitsyMonsterModel
-SPR spr_redBat_floor4_5_3
-00000000
-00100100
-10011001
 11111111
 11111111
-11011011
-11011011
-01000010
->
-00000000
-10000001
-10100101
-10011001
 11111111
 11111111
-11011011
-01011010
-NAME spr_redBat_floor4_5_3
-DLG dlg_redBat_floor4_5_3_instance
-POS room_floor4 9,7
+00100100
+00100100
+11111111
+POS room_test2 8,7
+DLG dlg_the11FShop
 
-# generated from TowerBitsyMonsterModel
-SPR spr_goldenGuard_floor2_9_2
-00111110
-00101010
-00100010
-00011100
-00111100
-01011110
-00011100
-00010000
->
-00111110
-00101010
-00100010
-00011100
-00111100
-01011110
-00011100
+# generated from TowerBitsyNpcModel
+SPR spr_the11FShopR
+00000000
+11110000
+11111000
+11111100
+11111110
 00000100
-NAME spr_goldenGuard_floor2_9_2
-DLG dlg_goldenGuard_floor2_9_2_instance
-POS room_floor2 13,6
-
-# generated from TowerBitsyMonsterModel
-SPR spr_goldenGuard_floor2_8_6
-00111110
-00101010
-00100010
-00011100
-00111100
-01011110
-00011100
-00010000
->
-00111110
-00101010
-00100010
-00011100
-00111100
-01011110
-00011100
 00000100
-NAME spr_goldenGuard_floor2_8_6
-DLG dlg_goldenGuard_floor2_8_6_instance
-POS room_floor2 12,10
+11111100
+POS room_test2 9,7
+DLG dlg_the11FShop
 
-# generated from TowerBitsyMonsterModel
-SPR spr_goldenLeader_floor2_3_0
-00111110
-00101010
-00100011
-11011101
-11111101
-11011110
-00011100
-00010000
->
-00111110
-00101010
-00100011
-11011101
-11111101
-11011110
-00011100
-00000100
-NAME spr_goldenLeader_floor2_3_0
-DLG dlg_goldenLeader_floor2_3_0_instance
-POS room_floor2 7,4
-
-# generated from TowerBitsyMonsterModel
-SPR spr_juniorWizard_floor1_6_5
-00000000
-01010100
-00111000
-01101100
-11111110
-00010000
-00010000
-00011000
->
-00000000
-00000000
-01010100
-00111000
-01101100
-11111110
-00010000
-00011000
-NAME spr_juniorWizard_floor1_6_5
-DLG dlg_juniorWizard_floor1_6_5_instance
-POS room_floor1 10,9
-
-# generated from TowerBitsyMonsterModel
-SPR spr_juniorWizard_floor5_5_0
-00000000
-01010100
-00111000
-01101100
-11111110
-00010000
-00010000
-00011000
->
-00000000
-00000000
-01010100
-00111000
-01101100
-11111110
-00010000
-00011000
-NAME spr_juniorWizard_floor5_5_0
-DLG dlg_juniorWizard_floor5_5_0_instance
-POS room_floor5 9,4
-
-# generated from TowerBitsyMonsterModel
-SPR spr_juniorWizard_floor5_8_0
-00000000
-01010100
-00111000
-01101100
-11111110
-00010000
-00010000
-00011000
->
-00000000
-00000000
-01010100
-00111000
-01101100
-11111110
-00010000
-00011000
-NAME spr_juniorWizard_floor5_8_0
-DLG dlg_juniorWizard_floor5_8_0_instance
-POS room_floor5 12,4
-
-# generated from TowerBitsyMonsterModel
-SPR spr_juniorWizard_floor5_4_1
-00000000
-01010100
-00111000
-01101100
-11111110
-00010000
-00010000
-00011000
->
-00000000
-00000000
-01010100
-00111000
-01101100
-11111110
-00010000
-00011000
-NAME spr_juniorWizard_floor5_4_1
-DLG dlg_juniorWizard_floor5_4_1_instance
-POS room_floor5 8,5
-
-# generated from TowerBitsyMonsterModel
-SPR spr_juniorWizard_floor5_9_1
-00000000
-01010100
-00111000
-01101100
-11111110
-00010000
-00010000
-00011000
->
-00000000
-00000000
-01010100
-00111000
-01101100
-11111110
-00010000
-00011000
-NAME spr_juniorWizard_floor5_9_1
-DLG dlg_juniorWizard_floor5_9_1_instance
-POS room_floor5 13,5
-
-# generated from TowerBitsyMonsterModel
-SPR spr_juniorWizard_floor5_2_3
-00000000
-01010100
-00111000
-01101100
-11111110
-00010000
-00010000
-00011000
->
-00000000
-00000000
-01010100
-00111000
-01101100
-11111110
-00010000
-00011000
-NAME spr_juniorWizard_floor5_2_3
-DLG dlg_juniorWizard_floor5_2_3_instance
-POS room_floor5 6,7
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor0_5_7
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
+# generated from TowerBitsyNpcModel
+SPR spr_the4FThief
 11111111
-00000000
-NAME spr_yellowDoor_floor0_5_7
-DLG dlg_yellowDoor_floor0_5_7_instance
-POS room_floor0 9,11
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+11111111
+POS room_test2 4,7
+DLG dlg_the4FThief
 
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor1_3_2
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
+# generated from TowerBitsyNpcModel
+SPR spr_the18FPrincess
 11111111
-00000000
-NAME spr_yellowDoor_floor1_3_2
-DLG dlg_yellowDoor_floor1_3_2_instance
-POS room_floor1 7,6
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor1_1_4
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
 11111111
-00000000
-NAME spr_yellowDoor_floor1_1_4
-DLG dlg_yellowDoor_floor1_1_4_instance
-POS room_floor1 5,8
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor1_5_5
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
 11111111
-00000000
-NAME spr_yellowDoor_floor1_5_5
-DLG dlg_yellowDoor_floor1_5_5_instance
-POS room_floor1 9,9
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor1_1_7
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
 11111111
-00000000
-NAME spr_yellowDoor_floor1_1_7
-DLG dlg_yellowDoor_floor1_1_7_instance
-POS room_floor1 5,11
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor1_9_8
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
 11111111
-00000000
-NAME spr_yellowDoor_floor1_9_8
-DLG dlg_yellowDoor_floor1_9_8_instance
-POS room_floor1 13,12
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor2_9_3
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
 11111111
-00000000
-NAME spr_yellowDoor_floor2_9_3
-DLG dlg_yellowDoor_floor2_9_3_instance
-POS room_floor2 13,7
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor2_7_4
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
 11111111
-00000000
-NAME spr_yellowDoor_floor2_7_4
-DLG dlg_yellowDoor_floor2_7_4_instance
-POS room_floor2 11,8
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor2_2_5
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
 11111111
-00000000
-NAME spr_yellowDoor_floor2_2_5
-DLG dlg_yellowDoor_floor2_2_5_instance
-POS room_floor2 6,9
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor2_5_5
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor2_5_5
-DLG dlg_yellowDoor_floor2_5_5_instance
-POS room_floor2 9,9
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor2_8_5
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor2_8_5
-DLG dlg_yellowDoor_floor2_8_5_instance
-POS room_floor2 12,9
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor2_2_7
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor2_2_7
-DLG dlg_yellowDoor_floor2_2_7_instance
-POS room_floor2 6,11
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor3_5_2
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor3_5_2
-DLG dlg_yellowDoor_floor3_5_2_instance
-POS room_floor3 9,6
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor3_1_3
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor3_1_3
-DLG dlg_yellowDoor_floor3_1_3_instance
-POS room_floor3 5,7
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor3_7_7
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor3_7_7
-DLG dlg_yellowDoor_floor3_7_7_instance
-POS room_floor3 11,11
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor4_0_1
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor4_0_1
-DLG dlg_yellowDoor_floor4_0_1_instance
-POS room_floor4 4,5
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor4_2_1
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor4_2_1
-DLG dlg_yellowDoor_floor4_2_1_instance
-POS room_floor4 6,5
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor4_8_1
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor4_8_1
-DLG dlg_yellowDoor_floor4_8_1_instance
-POS room_floor4 12,5
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor4_10_1
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor4_10_1
-DLG dlg_yellowDoor_floor4_10_1_instance
-POS room_floor4 14,5
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor5_8_2
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor5_8_2
-DLG dlg_yellowDoor_floor5_8_2_instance
-POS room_floor5 12,6
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor5_1_3
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor5_1_3
-DLG dlg_yellowDoor_floor5_1_3_instance
-POS room_floor5 5,7
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor5_5_8
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor5_5_8
-DLG dlg_yellowDoor_floor5_5_8_instance
-POS room_floor5 9,12
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor5_9_8
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor5_9_8
-DLG dlg_yellowDoor_floor5_9_8_instance
-POS room_floor5 13,12
-
-# generated from TowerBitsyDoorModel
-SPR spr_yellowDoor_floor5_8_9
-00111000
-01010101
-01010110
-01010101
-01010111
-01010100
-11111111
-00000000
-NAME spr_yellowDoor_floor5_8_9
-DLG dlg_yellowDoor_floor5_8_9_instance
-POS room_floor5 12,13
-
-# generated from TowerBitsyDoorModel
-SPR spr_blueDoor_floor2_5_7
-00111000
-01010101
-11111110
-01010101
-11111111
-01010100
-11111111
-00000000 
-NAME spr_blueDoor_floor2_5_7
-DLG dlg_blueDoor_floor2_5_7_instance
-POS room_floor2 9,11
-
-# generated from TowerBitsyDoorModel
-SPR spr_blueDoor_floor4_5_8
-00111000
-01010101
-11111110
-01010101
-11111111
-01010100
-11111111
-00000000 
-NAME spr_blueDoor_floor4_5_8
-DLG dlg_blueDoor_floor4_5_8_instance
-POS room_floor4 9,12
-
-# generated from TowerBitsyDoorModel
-SPR spr_blueDoor_floor5_7_8
-00111000
-01010101
-11111110
-01010101
-11111111
-01010100
-11111111
-00000000 
-NAME spr_blueDoor_floor5_7_8
-DLG dlg_blueDoor_floor5_7_8_instance
-POS room_floor5 11,12
-
-# generated from TowerBitsyDoorModel
-SPR spr_redDoor_floor1_5_8
-00000000
-10111101
-01111110
-01111110
-01011110
-01111110
-11111110
-00000000 
-NAME spr_redDoor_floor1_5_8
-DLG dlg_redDoor_floor1_5_8_instance
-POS room_floor1 9,12
-
-# generated from TowerBitsyDoorModel
-SPR spr_redDoor_floor4_5_5
-00000000
-10111101
-01111110
-01111110
-01011110
-01111110
-11111110
-00000000 
-NAME spr_redDoor_floor4_5_5
-DLG dlg_redDoor_floor4_5_5_instance
-POS room_floor4 9,9
+POS room_test2 6,8
+DLG dlg_the18FPrincess
 
 
 
@@ -3335,6 +1442,30 @@ You pick up the holy-sword, enhance: {printTile "UI_Atk"} {print let_enhance_bef
 """
 NAME dlg_holySword
 
+DLG dlg_ironShield
+"""
+{let_enhance_before = member_playerDef}
+{member_playerDef = member_playerDef + 10}
+You pick up the iron-shield, enhance: {printTile "UI_Def"} {print let_enhance_before} -> {print member_playerDef}(jump "fun_updateUI_all")
+"""
+NAME dlg_ironShield
+
+DLG dlg_steelShield
+"""
+{let_enhance_before = member_playerDef}
+{member_playerDef = member_playerDef + 30}
+You pick up the steel-shield, enhance: {printTile "UI_Def"} {print let_enhance_before} -> {print member_playerDef}(jump "fun_updateUI_all")
+"""
+NAME dlg_steelShield
+
+DLG dlg_holyShield
+"""
+{let_enhance_before = member_playerDef}
+{member_playerDef = member_playerDef + 120}
+You pick up the holy-shield, enhance: {printTile "UI_Def"} {print let_enhance_before} -> {print member_playerDef}(jump "fun_updateUI_all")
+"""
+NAME dlg_holyShield
+
 DLG dlg_atkGem
 """
 {let_enhance_before = member_playerAtk}
@@ -3351,12 +1482,99 @@ Enhance: {printTile "UI_Def"} {print let_enhance_before} -> {print member_player
 """
 NAME dlg_defGem
 
+DLG dlg_smallFeather
+"""
+{member_playerLevel = member_playerLevel + 1}
+{member_playerHp = member_playerHp + 1000}
+{member_playerAtk = member_playerAtk + 7}
+{member_playerDef = member_playerDef + 7}
+Level up! {printTile "UI_level"} {print member_playerLevel}(jump "fun_updateUI_all")
+"""
+NAME dlg_smallFeather
+
+DLG dlg_bigFeather
+"""
+{member_playerLevel = member_playerLevel + 3}
+{member_playerHp = member_playerHp + 3000}
+{member_playerAtk = member_playerAtk + 21}
+{member_playerDef = member_playerDef + 21}
+Level up! {printTile "UI_level"} {print member_playerLevel}(jump "fun_updateUI_all")
+"""
+NAME dlg_bigFeather
+
+DLG dlg_holyWater
+"""
+{member_playerHp = member_playerHp * 2}
+The holy water doubles your {printTile "UI_Hp"}: {print member_playerHp}(jump "fun_updateUI_all")
+"""
+NAME dlg_holyWater
+
+DLG dlg_holyLight
+"""
+{member_playerHasForecast = 1}
+You got the holy light. It reveals the monsters' data.(jump "fun_updateUI_all")
+"""
+NAME dlg_holyLight
+
+DLG dlg_compass
+"""
+{member_playerHasJump = 1}
+You got the compass. It lets you travel between visited floors.(jump "fun_updateUI_all")
+"""
+NAME dlg_compass
+
+DLG dlg_keyBox
+"""
+{let_enhance_before = 0}
+You got a key box: {printTile "UI_yellowKey"} +1, {printTile "UI_blueKey"} +1, {printTile "UI_redKey"} +1.
+{item "item_yellowKey" {{item "item_yellowKey"} + 1}}
+{item "item_blueKey" {{item "item_blueKey"} + 1}}
+{item "item_redKey" {{item "item_redKey"} + 1}}
+(jump "fun_updateUI_all")
+"""
+NAME dlg_keyBox
+
+DLG dlg_hammer
+"""
+{member_playerHasHammer = 1}
+You got the star hammer. Someone in the tower may need it.(jump "fun_updateUI_all")
+"""
+NAME dlg_hammer
+
+DLG dlg_gold
+"""
+{member_playerMoney = member_playerMoney + 300}
+You got the gold: {printTile "UI_money"} +300.(jump "fun_updateUI_all")
+"""
+NAME dlg_gold
+
+DLG dlg_fireWand
+"""
+{member_playerHasFireWand = 1}
+You got the fire wand. One of the three seals.(jump "fun_updateUI_all")
+"""
+NAME dlg_fireWand
+
+DLG dlg_heartWand
+"""
+{member_playerHasHeartWand = 1}
+You got the heart wand. One of the three seals.(jump "fun_updateUI_all")
+"""
+NAME dlg_heartWand
+
+DLG dlg_iceWand
+"""
+{member_playerHasIceWand = 1}
+You got the ice wand. One of the three seals.(jump "fun_updateUI_all")
+"""
+NAME dlg_iceWand
+
 # ------ file constDialogPart-npc.txt ------
 
 DLG dlg_starterFaery
 """
 I'm finding the FAERY CROSS {printItem "item_faeryCross"}, give it to me and I will improve your power. See you later.
-{eraseAllNow "SPR, spr_starterFaery, room_floor0"}{drawNow "SPR, spr_tradeFaery, 8, 12, room_floor0"}(jump "fun_updateUI_all")
+{eraseAllNow "SPR, spr_starterFaery, room_test2"}{drawNow "SPR, spr_tradeFaery, 8, 6, room_test2"}(jump "fun_updateUI_all")
 """
 NAME dlg_starterFaery
 
@@ -3365,7 +1583,7 @@ DLG dlg_tradeFaery
 {
   - member_playerHasFaeryCross > 0 ?
     {let_trade_can_afford = 1}
-  - else   
+  - else
     {let_trade_can_afford = 0}
 }{
   - let_trade_can_afford == 1 ?
@@ -3386,7 +1604,7 @@ DLG dlg_tradeFaery_ask
 }(jump "dlg_tradeFaery_checkComfirmed")
 """
 NAME dlg_tradeFaery_ask
-        
+
 DLG dlg_tradeFaery_checkComfirmed
 """
 {
@@ -3398,12 +1616,12 @@ DLG dlg_tradeFaery_checkComfirmed
     {member_playerDef = member_playerDef * 4.0 / 3.0}
     {member_playerAtk = (jsNow "Math.ceil(scriptInterpreter.GetVariable('member_playerAtk'))")}
     {member_playerDef = (jsNow "Math.ceil(scriptInterpreter.GetVariable('member_playerDef'))")}
-    I improve your power: {printTile "UI_Atk"} {print let_enhance_atk_before} -> {print member_playerAtk}, {printTile "UI_Def"} {print let_enhance_def_before} -> {print member_playerDef}.{eraseAllNow "SPR, spr_tradeFaery, room_floor0"}(jump "fun_updateUI_all")
+    I improve your power: {printTile "UI_Atk"} {print let_enhance_atk_before} -> {print member_playerAtk}, {printTile "UI_Def"} {print let_enhance_def_before} -> {print member_playerDef}.{eraseAllNow "SPR, spr_tradeFaery, room_test2"}(jump "fun_updateUI_all")
   - else?
     You can do it later.
 }
 """
-NAME dlg_tradeFaery_checkComfirmed  
+NAME dlg_tradeFaery_checkComfirmed
 
 DLG dlg_the5FElder
 """
@@ -3434,17 +1652,17 @@ DLG dlg_currentElder
 The price is ...{
   - member_playerExp >= arg_currentElderPrice_1 ?
     {let_trade_can_afford_1 = 1}
-  - else   
+  - else
     {let_trade_can_afford_1 = 0}
 }{
   - member_playerExp >= arg_currentElderPrice_2 ?
     {let_trade_can_afford_2 = 1}
-  - else   
+  - else
     {let_trade_can_afford_2 = 0}
 }{
   - member_playerExp >= arg_currentElderPrice_3 ?
     {let_trade_can_afford_3 = 1}
-  - else   
+  - else
     {let_trade_can_afford_3 = 0}
 }(jump "dlg_currentElder_ask")
 """
@@ -3457,21 +1675,21 @@ DLG dlg_currentElder_ask
     {
       - let_trade_can_afford_1 == 1 ?
         {let_trade_confirmed = 1}
-      - else   
+      - else
         {let_trade_confirmed = -1}
     }
   - {printTile "UI_Atk"}x{print arg_currentElderAtkAmount}
     {
       - let_trade_can_afford_2 == 1 ?
         {let_trade_confirmed = 2}
-      - else   
+      - else
         {let_trade_confirmed = -1}
     }
   - {printTile "UI_Def"}x{print arg_currentElderDefAmount}
     {
       - let_trade_can_afford_3 == 1 ?
         {let_trade_confirmed = 3}
-      - else   
+      - else
         {let_trade_confirmed = -1}
     }
   - No
@@ -3504,7 +1722,7 @@ DLG dlg_currentElder_checkComfirmed
     You choose not to trade.
 }
 """
-NAME dlg_currentElder_checkComfirmed  
+NAME dlg_currentElder_checkComfirmed
 
 DLG dlg_the3FShop
 """
@@ -3518,11 +1736,11 @@ NAME dlg_the3FShop
 
 DLG dlg_currentShop
 """
-The price is [money_icon]x{print arg_currentShopPrice}.
+The price is {printTile "UI_money"}x{print arg_currentShopPrice}.
 {
   - member_playerMoney >= arg_currentShopPrice ?
     {let_trade_can_afford = 1}
-  - else   
+  - else
     {let_trade_can_afford = 0}
 }{
   - let_trade_can_afford == 1 ?
@@ -3547,7 +1765,7 @@ DLG dlg_currentShop_ask
 }(jump "dlg_currentShop_checkComfirmed")
 """
 NAME dlg_currentShop_ask
-        
+
 DLG dlg_currentShop_checkComfirmed
 """
 {
@@ -3567,7 +1785,294 @@ DLG dlg_currentShop_checkComfirmed
     You choose not to trade.
 }
 """
-NAME dlg_currentShop_checkComfirmed  
+NAME dlg_currentShop_checkComfirmed
+
+DLG dlg_the5FMerchant
+"""
+{arg_merchantYellowKeyPrice = 10}
+{arg_merchantBlueKeyPrice = 50}
+{arg_merchantRedKeyPrice = 100}
+(jump "dlg_currentMerchant")
+"""
+NAME dlg_the5FMerchant
+
+DLG dlg_currentMerchant
+"""
+Keys for sale. You have {printTile "UI_money"}x{print member_playerMoney}.{
+  - member_playerMoney >= arg_merchantYellowKeyPrice ?
+    {let_merchant_can_afford_1 = 1}
+  - else
+    {let_merchant_can_afford_1 = 0}
+}{
+  - member_playerMoney >= arg_merchantBlueKeyPrice ?
+    {let_merchant_can_afford_2 = 1}
+  - else
+    {let_merchant_can_afford_2 = 0}
+}{
+  - member_playerMoney >= arg_merchantRedKeyPrice ?
+    {let_merchant_can_afford_3 = 1}
+  - else
+    {let_merchant_can_afford_3 = 0}
+}(jump "dlg_currentMerchant_ask")
+"""
+NAME dlg_currentMerchant
+
+DLG dlg_currentMerchant_ask
+"""
+{choice
+  - {printTile "UI_yellowKey"}x1 ({print arg_merchantYellowKeyPrice} money)
+    {
+      - let_merchant_can_afford_1 == 1 ?
+        {let_trade_confirmed = 1}
+      - else
+        {let_trade_confirmed = -1}
+    }
+  - {printTile "UI_blueKey"}x1 ({print arg_merchantBlueKeyPrice} money)
+    {
+      - let_merchant_can_afford_2 == 1 ?
+        {let_trade_confirmed = 2}
+      - else
+        {let_trade_confirmed = -1}
+    }
+  - {printTile "UI_redKey"}x1 ({print arg_merchantRedKeyPrice} money)
+    {
+      - let_merchant_can_afford_3 == 1 ?
+        {let_trade_confirmed = 3}
+      - else
+        {let_trade_confirmed = -1}
+    }
+  - No
+    {let_trade_confirmed = 0}
+}(jump "dlg_currentMerchant_check")
+"""
+NAME dlg_currentMerchant_ask
+
+DLG dlg_currentMerchant_check
+"""
+{
+  - let_trade_confirmed == -1 ?
+    You can't afford it.
+  - let_trade_confirmed == 1 ?
+    {member_playerMoney = member_playerMoney - arg_merchantYellowKeyPrice}
+    {item "item_yellowKey" {{item "item_yellowKey"} + 1}}
+    Bought 1 yellow key.(jump "fun_updateUI_all")
+  - let_trade_confirmed == 2 ?
+    {member_playerMoney = member_playerMoney - arg_merchantBlueKeyPrice}
+    {item "item_blueKey" {{item "item_blueKey"} + 1}}
+    Bought 1 blue key.(jump "fun_updateUI_all")
+  - let_trade_confirmed == 3 ?
+    {member_playerMoney = member_playerMoney - arg_merchantRedKeyPrice}
+    {item "item_redKey" {{item "item_redKey"} + 1}}
+    Bought 1 red key.(jump "fun_updateUI_all")
+  - else?
+    You choose not to trade.
+}
+"""
+NAME dlg_currentMerchant_check
+
+DLG dlg_the11FShop
+"""
+{arg_currentShopPrice = 100}
+{arg_currentShopHpAmount = 4000}
+{arg_currentShopAtkAmount = 20}
+{arg_currentShopDefAmount = 20}
+(jump "dlg_currentShop")
+"""
+NAME dlg_the11FShop
+
+DLG dlg_the12FMerchant
+"""
+{arg_merchantYellowKeyPrice = 7}
+{arg_merchantBlueKeyPrice = 35}
+{arg_merchantRedKeyPrice = 70}
+(jump "dlg_currentMerchantBuy")
+"""
+NAME dlg_the12FMerchant
+
+DLG dlg_currentMerchantBuy
+"""
+{let_merchant_yellowKeys = {item "item_yellowKey"}}
+{let_merchant_blueKeys = {item "item_blueKey"}}
+{let_merchant_redKeys = {item "item_redKey"}}
+I buy keys. You have {printTile "UI_yellowKey"}x{print let_merchant_yellowKeys}, {printTile "UI_blueKey"}x{print let_merchant_blueKeys}, {printTile "UI_redKey"}x{print let_merchant_redKeys}.{choice
+  - Sell 1 yellow key (+{print arg_merchantYellowKeyPrice} money)
+    {
+      - let_merchant_yellowKeys > 0 ?
+        {let_trade_confirmed = 1}
+      - else
+        {let_trade_confirmed = -1}
+    }
+  - Sell 1 blue key (+{print arg_merchantBlueKeyPrice} money)
+    {
+      - let_merchant_blueKeys > 0 ?
+        {let_trade_confirmed = 2}
+      - else
+        {let_trade_confirmed = -1}
+    }
+  - Sell 1 red key (+{print arg_merchantRedKeyPrice} money)
+    {
+      - let_merchant_redKeys > 0 ?
+        {let_trade_confirmed = 3}
+      - else
+        {let_trade_confirmed = -1}
+    }
+  - No
+    {let_trade_confirmed = 0}
+}(jump "dlg_currentMerchantBuy_check")
+"""
+NAME dlg_currentMerchantBuy
+
+DLG dlg_currentMerchantBuy_check
+"""
+{
+  - let_trade_confirmed == -1 ?
+    You don't have that key.
+  - let_trade_confirmed == 1 ?
+    {item "item_yellowKey" {{item "item_yellowKey"} - 1}}
+    {member_playerMoney = member_playerMoney + arg_merchantYellowKeyPrice}
+    Sold 1 yellow key.(jump "fun_updateUI_all")
+  - let_trade_confirmed == 2 ?
+    {item "item_blueKey" {{item "item_blueKey"} - 1}}
+    {member_playerMoney = member_playerMoney + arg_merchantBlueKeyPrice}
+    Sold 1 blue key.(jump "fun_updateUI_all")
+  - let_trade_confirmed == 3 ?
+    {item "item_redKey" {{item "item_redKey"} - 1}}
+    {member_playerMoney = member_playerMoney + arg_merchantRedKeyPrice}
+    Sold 1 red key.(jump "fun_updateUI_all")
+  - else?
+    See you.
+}
+"""
+NAME dlg_currentMerchantBuy_check
+
+DLG dlg_the15FElder
+"""
+{
+  - member_playerGot15FElderBoost == 1 ?
+    Your attack is already boosted.
+  - member_playerExp >= 500 ?
+    {member_playerExp = member_playerExp - 500}
+    {member_playerAtk = member_playerAtk + 120}
+    {member_playerGot15FElderBoost = 1}
+    Your attack rises by 120.
+    (eraseAllNow "SPR, spr_the15FElder, room_test2")(jump "fun_updateUI_all")
+  - else
+    Come back with 500 exp.
+}
+"""
+NAME dlg_the15FElder
+
+DLG dlg_the15FMerchant
+"""
+{
+  - member_playerGot15FMerchantBoost == 1 ?
+    Your defense is already boosted.
+  - member_playerMoney >= 500 ?
+    {member_playerMoney = member_playerMoney - 500}
+    {member_playerDef = member_playerDef + 120}
+    {member_playerGot15FMerchantBoost = 1}
+    Your defense rises by 120.
+    (eraseAllNow "SPR, spr_the15FMerchant, room_test2")(jump "fun_updateUI_all")
+  - else
+    Come back with 500 gold.
+}
+"""
+NAME dlg_the15FMerchant
+
+DLG dlg_the16FElder
+"""
+{
+  - member_playerHasIceWand == 0 ?
+    {member_playerHasIceWand = 1}
+    {item "item_iceWand" {{item "item_iceWand"} + 1}}
+    The seal is weakening. Take this ice wand to the fairy.
+    (eraseAllNow "SPR, spr_the16FElder, room_test2")(jump "fun_updateUI_all")
+  - else
+    Hurry to the fairy.
+}
+"""
+NAME dlg_the16FElder
+
+DLG dlg_the18FPrincess
+"""
+{
+  - member_playerGotPrincessGift == 0 ?
+    {item "item_redKey" {{item "item_redKey"} + 1}}
+    {member_playerGotPrincessGift = 1}
+    You found the princess. She gives you a red key. Defeat the demon lord!
+    (eraseAllNow "SPR, spr_the18FPrincess, room_test2")(jump "fun_updateUI_all")
+  - else
+    Defeat the demon lord to free me!
+}
+"""
+NAME dlg_the18FPrincess
+
+DLG dlg_the4FThief
+"""
+{
+  - member_playerThiefStage == 0 ?
+    Jack: thanks for freeing me. I can open the door on 2F for you.
+    {member_playerThiefStage = 1}
+    (drawNow "TIL, source_char_empty, 5, 10, room_floor2")
+    (jump "fun_updateUI_all")
+  - member_playerThiefStage == 1 ?
+    {
+      - member_playerHasHammer == 1 ?
+        You found the star hammer! I will open the path on 18F.
+        {member_playerThiefStage = 2}
+        (drawNow "TIL, source_char_empty, 9, 12, room_floor18")
+        (drawNow "TIL, source_char_empty, 9, 13, room_floor18")
+        (jump "fun_updateUI_all")
+      - else
+        Bring me the star hammer and I will open the 18F path.
+    }
+  - else
+    The path is open. Go save the princess!
+}
+"""
+NAME dlg_the4FThief
+
+DLG dlg_the2FElder
+"""
+{
+  - member_playerGot2FSword == 0 ?
+    {member_playerAtk = member_playerAtk + 30}
+    {member_playerGot2FSword = 1}
+    Take this steel sword. {printTile "UI_Atk"} +30.
+    (eraseAllNow "SPR, spr_the2FElder, room_test2")(jump "fun_updateUI_all")
+  - else
+    Use it well.
+}
+"""
+NAME dlg_the2FElder
+
+DLG dlg_the2FMerchant
+"""
+{
+  - member_playerGot2FShield == 0 ?
+    {member_playerDef = member_playerDef + 30}
+    {member_playerGot2FShield = 1}
+    Take this steel shield. {printTile "UI_Def"} +30.
+    (eraseAllNow "SPR, spr_the2FMerchant, room_test2")(jump "fun_updateUI_all")
+  - else
+    Use it well.
+}
+"""
+NAME dlg_the2FMerchant
+
+DLG dlg_the22FFairy
+"""
+{
+  - member_playerGot22FBlessing == 0 ?
+    {member_playerAtk = member_playerAtk + 30}
+    {member_playerGot22FBlessing = 1}
+    The fairy grants you +30 attack.
+    (eraseAllNow "SPR, spr_the22FFairy, room_test2")(jump "fun_updateUI_all")
+  - else
+    Your power is already with you.
+}
+"""
+NAME dlg_the22FFairy
 
 # ------ file constDialogPart.txt ------
 
@@ -3586,7 +2091,6 @@ NAME fun_downstair
 DLG fun_towerSave
 """
 {globalVar_saveState = 2}
-(save)
 (jump "fun_updateUI_all")
 """
 NAME fun_towerSave
@@ -3617,25 +2121,25 @@ NAME fun_onStart
 
 DLG fun_postLoad
 """
-(jumpNow "fun_updateUI_all")Load done.
+Load done.
+(jump "fun_updateUI_all")
 """
 NAME fun_postLoad
 
 
 DLG dlg_end
-The demo is end. 
+You defeated the demon dragon and rescued the princess. The tower is free.
 NAME dlg_end
 
 DLG fun_updateUI_all
 """
 (updateNumberImagesNow "TIL, UI_playerFloor_, source_char_, source_char_empty, 3, member_playerFloor")
-(updateNumberImagesNow "TIL, UI_playerLevel_, source_char_, source_char_empty, 3, member_playerHp")
-(updateNumberImagesNow "TIL, UI_playerHp_, source_char_, source_char_empty, 6, member_playerHp")
-(updateNumberImagesNow "TIL, UI_playerHp_, source_char_, source_char_empty, 6, member_playerHp")
+(updateNumberImagesNow "TIL, UI_playerExp_, source_char_, source_char_empty, 5, member_playerExp")
+(updateNumberImagesNow "TIL, UI_playerHp_, source_char_, source_char_empty, 5, member_playerHp")
 (updateNumberImagesNow "TIL, UI_playerAtk_, source_char_, source_char_empty, 3, member_playerAtk")
 (updateNumberImagesNow "TIL, UI_playerDef_, source_char_, source_char_empty, 3, member_playerDef")
-(updateNumberImagesNow "TIL, UI_playerMoney_, source_char_, source_char_empty, 6, member_playerMoney")
-(updateNumberImagesNow "TIL, UI_playerLevel_, source_char_, source_char_empty, 3, member_playerLevel")
+(updateNumberImagesNow "TIL, UI_playerMoney_, source_char_, source_char_empty, 5, member_playerMoney")
+(updateNumberImagesNow "TIL, UI_playerLevel_, source_char_, source_char_empty, 2, member_playerLevel")
 {let_drawingNumber = {item "item_yellowKey"}}
 (updateNumberImagesNow "TIL, UI_playerYellowKey_, source_char_, source_char_empty, 2, let_drawingNumber")
 {let_drawingNumber = {item "item_blueKey"}}
@@ -3692,6 +2196,7 @@ DLG fun_afterBattle
   - arg_checkComfirmBattle_comfirmed == 1 ?
     {member_playerHp = member_playerHp - var_calculateBattle_playerCostHP}
     {member_playerMoney = member_playerMoney + arg_calculateBattle_ememyReward}
+    {member_playerExp = member_playerExp + arg_calculateBattle_ememyExp}
     (eraseAllByPointerNow "SPR, var_pointer_eraseTargetId, var_pointer_eraseSpriteRoomId")(jump "fun_updateUI_all")
   - else
     You choose not to fight.
@@ -3700,235 +2205,17 @@ DLG fun_afterBattle
 NAME fun_afterBattle
 
 # generated from TowerBitsyMonsterModel
-DLG dlg_seniorWizard_prototype
-"""
-{arg_calculateBattle_ememyATK = 200}
-{arg_calculateBattle_ememyDEF = 110}
-{arg_calculateBattle_ememyHP = 100}
-{arg_calculateBattle_ememyReward = 30}
-{arg_calculateBattle_ememyName = "senior-wizard"}
-(jump "fun_calculateBattle")
-"""
-NAME dlg_seniorWizard_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_stoneMonster_prototype
-"""
-{arg_calculateBattle_ememyATK = 115}
-{arg_calculateBattle_ememyDEF = 65}
-{arg_calculateBattle_ememyHP = 500}
-{arg_calculateBattle_ememyReward = 15}
-{arg_calculateBattle_ememyName = "stone-monster"}
-(jump "fun_calculateBattle")
-"""
-NAME dlg_stoneMonster_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_beastWarrior_prototype
-"""
-{arg_calculateBattle_ememyATK = 450}
-{arg_calculateBattle_ememyDEF = 330}
-{arg_calculateBattle_ememyHP = 900}
-{arg_calculateBattle_ememyReward = 50}
-{arg_calculateBattle_ememyName = "beast-warrior"}
-(jump "fun_calculateBattle")
-"""
-NAME dlg_beastWarrior_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_doppelsoldner_prototype
-"""
-{arg_calculateBattle_ememyATK = 620}
-{arg_calculateBattle_ememyDEF = 520}
-{arg_calculateBattle_ememyHP = 1200}
-{arg_calculateBattle_ememyReward = 65}
-{arg_calculateBattle_ememyName = "doppelsoldner"}
-(jump "fun_calculateBattle")
-"""
-NAME dlg_doppelsoldner_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_ghostGuard_prototype
-"""
-{arg_calculateBattle_ememyATK = 500}
-{arg_calculateBattle_ememyDEF = 400}
-{arg_calculateBattle_ememyHP = 1250}
-{arg_calculateBattle_ememyReward = 55}
-{arg_calculateBattle_ememyName = "ghost-guard"}
-(jump "fun_calculateBattle")
-"""
-NAME dlg_ghostGuard_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_seniorGuard_prototype
-"""
-{arg_calculateBattle_ememyATK = 560}
-{arg_calculateBattle_ememyDEF = 460}
-{arg_calculateBattle_ememyHP = 1500}
-{arg_calculateBattle_ememyReward = 60}
-{arg_calculateBattle_ememyName = "senior-guard"}
-(jump "fun_calculateBattle")
-"""
-NAME dlg_seniorGuard_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_shadowWarrior_prototype
-"""
-{arg_calculateBattle_ememyATK = 1150}
-{arg_calculateBattle_ememyDEF = 1050}
-{arg_calculateBattle_ememyHP = 3100}
-{arg_calculateBattle_ememyReward = 92}
-{arg_calculateBattle_ememyName = "shadow-warrior"}
-(jump "fun_calculateBattle")
-"""
-NAME dlg_shadowWarrior_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_greenSlime_floor1_3_0_instance
-"""
-{var_pointer_eraseTargetId = "spr_greenSlime_floor1_3_0"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_greenSlime_prototype")
-"""
-NAME dlg_greenSlime_floor1_3_0_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_greenSlime_floor1_5_0_instance
-"""
-{var_pointer_eraseTargetId = "spr_greenSlime_floor1_5_0"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_greenSlime_prototype")
-"""
-NAME dlg_greenSlime_floor1_5_0_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_greenSlime_floor1_7_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_greenSlime_floor1_7_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_greenSlime_prototype")
-"""
-NAME dlg_greenSlime_floor1_7_5_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_greenSlime_floor3_0_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_greenSlime_floor3_0_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_greenSlime_prototype")
-"""
-NAME dlg_greenSlime_floor3_0_5_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_greenSlime_floor3_0_6_instance
-"""
-{var_pointer_eraseTargetId = "spr_greenSlime_floor3_0_6"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_greenSlime_prototype")
-"""
-NAME dlg_greenSlime_floor3_0_6_instance
-
-# generated from TowerBitsyMonsterModel
 DLG dlg_greenSlime_prototype
 """
 {arg_calculateBattle_ememyATK = 20}
 {arg_calculateBattle_ememyDEF = 1}
 {arg_calculateBattle_ememyHP = 50}
 {arg_calculateBattle_ememyReward = 1}
+{arg_calculateBattle_ememyExp = 1}
 {arg_calculateBattle_ememyName = "green-slime"}
 (jump "fun_calculateBattle")
 """
 NAME dlg_greenSlime_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_redSlime_floor1_4_0_instance
-"""
-{var_pointer_eraseTargetId = "spr_redSlime_floor1_4_0"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_redSlime_prototype")
-"""
-NAME dlg_redSlime_floor1_4_0_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_redSlime_floor3_1_0_instance
-"""
-{var_pointer_eraseTargetId = "spr_redSlime_floor3_1_0"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_redSlime_prototype")
-"""
-NAME dlg_redSlime_floor3_1_0_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_redSlime_floor3_0_1_instance
-"""
-{var_pointer_eraseTargetId = "spr_redSlime_floor3_0_1"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_redSlime_prototype")
-"""
-NAME dlg_redSlime_floor3_0_1_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_redSlime_floor3_10_3_instance
-"""
-{var_pointer_eraseTargetId = "spr_redSlime_floor3_10_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_redSlime_prototype")
-"""
-NAME dlg_redSlime_floor3_10_3_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_redSlime_floor3_4_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_redSlime_floor3_4_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_redSlime_prototype")
-"""
-NAME dlg_redSlime_floor3_4_5_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_redSlime_floor3_10_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_redSlime_floor3_10_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_redSlime_prototype")
-"""
-NAME dlg_redSlime_floor3_10_5_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_redSlime_floor3_6_8_instance
-"""
-{var_pointer_eraseTargetId = "spr_redSlime_floor3_6_8"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_redSlime_prototype")
-"""
-NAME dlg_redSlime_floor3_6_8_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_redSlime_floor3_8_8_instance
-"""
-{var_pointer_eraseTargetId = "spr_redSlime_floor3_8_8"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_redSlime_prototype")
-"""
-NAME dlg_redSlime_floor3_8_8_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_redSlime_floor4_0_6_instance
-"""
-{var_pointer_eraseTargetId = "spr_redSlime_floor4_0_6"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_redSlime_prototype")
-"""
-NAME dlg_redSlime_floor4_0_6_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_redSlime_floor4_10_6_instance
-"""
-{var_pointer_eraseTargetId = "spr_redSlime_floor4_10_6"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_redSlime_prototype")
-"""
-NAME dlg_redSlime_floor4_10_6_instance
 
 # generated from TowerBitsyMonsterModel
 DLG dlg_redSlime_prototype
@@ -3937,145 +2224,11 @@ DLG dlg_redSlime_prototype
 {arg_calculateBattle_ememyDEF = 2}
 {arg_calculateBattle_ememyHP = 70}
 {arg_calculateBattle_ememyReward = 2}
+{arg_calculateBattle_ememyExp = 2}
 {arg_calculateBattle_ememyName = "red-slime"}
 (jump "fun_calculateBattle")
 """
 NAME dlg_redSlime_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor1_8_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor1_8_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor1_8_5_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor3_9_1_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor3_9_1"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor3_9_1_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor3_10_4_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor3_10_4"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor3_10_4_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor3_3_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor3_3_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor3_3_5_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor3_5_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor3_5_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor3_5_5_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor3_4_8_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor3_4_8"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor3_4_8_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor3_7_9_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor3_7_9"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor3_7_9_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor4_0_4_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor4_0_4"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor4_0_4_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor4_10_4_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor4_10_4"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor4_10_4_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor4_0_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor4_0_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor4_0_5_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor4_10_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor4_10_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor4_10_5_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor5_5_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor5_5_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor5_5_5_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor5_3_8_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor5_3_8"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor5_3_8_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor5_5_9_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor5_5_9"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor5_5_9_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallBat_floor5_2_10_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallBat_floor5_2_10"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_smallBat_prototype")
-"""
-NAME dlg_smallBat_floor5_2_10_instance
 
 # generated from TowerBitsyMonsterModel
 DLG dlg_smallBat_prototype
@@ -4084,73 +2237,11 @@ DLG dlg_smallBat_prototype
 {arg_calculateBattle_ememyDEF = 5}
 {arg_calculateBattle_ememyHP = 100}
 {arg_calculateBattle_ememyReward = 3}
+{arg_calculateBattle_ememyExp = 3}
 {arg_calculateBattle_ememyName = "small-bat"}
 (jump "fun_calculateBattle")
 """
 NAME dlg_smallBat_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_blackSlime_floor1_8_4_instance
-"""
-{var_pointer_eraseTargetId = "spr_blackSlime_floor1_8_4"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_blackSlime_prototype")
-"""
-NAME dlg_blackSlime_floor1_8_4_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_blackSlime_floor4_1_0_instance
-"""
-{var_pointer_eraseTargetId = "spr_blackSlime_floor4_1_0"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_blackSlime_prototype")
-"""
-NAME dlg_blackSlime_floor4_1_0_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_blackSlime_floor4_9_0_instance
-"""
-{var_pointer_eraseTargetId = "spr_blackSlime_floor4_9_0"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_blackSlime_prototype")
-"""
-NAME dlg_blackSlime_floor4_9_0_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_blackSlime_floor4_3_10_instance
-"""
-{var_pointer_eraseTargetId = "spr_blackSlime_floor4_3_10"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_blackSlime_prototype")
-"""
-NAME dlg_blackSlime_floor4_3_10_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_blackSlime_floor4_7_10_instance
-"""
-{var_pointer_eraseTargetId = "spr_blackSlime_floor4_7_10"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_blackSlime_prototype")
-"""
-NAME dlg_blackSlime_floor4_7_10_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_blackSlime_floor5_3_6_instance
-"""
-{var_pointer_eraseTargetId = "spr_blackSlime_floor5_3_6"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_blackSlime_prototype")
-"""
-NAME dlg_blackSlime_floor5_3_6_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_blackSlime_floor5_3_7_instance
-"""
-{var_pointer_eraseTargetId = "spr_blackSlime_floor5_3_7"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_blackSlime_prototype")
-"""
-NAME dlg_blackSlime_floor5_3_7_instance
 
 # generated from TowerBitsyMonsterModel
 DLG dlg_blackSlime_prototype
@@ -4159,73 +2250,11 @@ DLG dlg_blackSlime_prototype
 {arg_calculateBattle_ememyDEF = 10}
 {arg_calculateBattle_ememyHP = 200}
 {arg_calculateBattle_ememyReward = 5}
+{arg_calculateBattle_ememyExp = 5}
 {arg_calculateBattle_ememyName = "black-slime"}
 (jump "fun_calculateBattle")
 """
 NAME dlg_blackSlime_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallSkeleton_floor1_2_2_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallSkeleton_floor1_2_2"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_smallSkeleton_prototype")
-"""
-NAME dlg_smallSkeleton_floor1_2_2_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallSkeleton_floor1_1_3_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallSkeleton_floor1_1_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_smallSkeleton_prototype")
-"""
-NAME dlg_smallSkeleton_floor1_1_3_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallSkeleton_floor3_1_2_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallSkeleton_floor3_1_2"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_smallSkeleton_prototype")
-"""
-NAME dlg_smallSkeleton_floor3_1_2_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallSkeleton_floor3_5_3_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallSkeleton_floor3_5_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_smallSkeleton_prototype")
-"""
-NAME dlg_smallSkeleton_floor3_5_3_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallSkeleton_floor4_2_3_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallSkeleton_floor4_2_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_smallSkeleton_prototype")
-"""
-NAME dlg_smallSkeleton_floor4_2_3_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallSkeleton_floor4_8_3_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallSkeleton_floor4_8_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_smallSkeleton_prototype")
-"""
-NAME dlg_smallSkeleton_floor4_8_3_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_smallSkeleton_floor5_6_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_smallSkeleton_floor5_6_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_smallSkeleton_prototype")
-"""
-NAME dlg_smallSkeleton_floor5_6_5_instance
 
 # generated from TowerBitsyMonsterModel
 DLG dlg_smallSkeleton_prototype
@@ -4234,64 +2263,11 @@ DLG dlg_smallSkeleton_prototype
 {arg_calculateBattle_ememyDEF = 5}
 {arg_calculateBattle_ememyHP = 110}
 {arg_calculateBattle_ememyReward = 5}
+{arg_calculateBattle_ememyExp = 4}
 {arg_calculateBattle_ememyName = "small-skeleton"}
 (jump "fun_calculateBattle")
 """
 NAME dlg_smallSkeleton_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_skeletonSoldier_floor1_1_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_skeletonSoldier_floor1_1_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_skeletonSoldier_prototype")
-"""
-NAME dlg_skeletonSoldier_floor1_1_5_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_skeletonSoldier_floor1_1_8_instance
-"""
-{var_pointer_eraseTargetId = "spr_skeletonSoldier_floor1_1_8"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_skeletonSoldier_prototype")
-"""
-NAME dlg_skeletonSoldier_floor1_1_8_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_skeletonSoldier_floor5_4_2_instance
-"""
-{var_pointer_eraseTargetId = "spr_skeletonSoldier_floor5_4_2"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_skeletonSoldier_prototype")
-"""
-NAME dlg_skeletonSoldier_floor5_4_2_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_skeletonSoldier_floor5_5_3_instance
-"""
-{var_pointer_eraseTargetId = "spr_skeletonSoldier_floor5_5_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_skeletonSoldier_prototype")
-"""
-NAME dlg_skeletonSoldier_floor5_5_3_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_skeletonSoldier_floor5_9_3_instance
-"""
-{var_pointer_eraseTargetId = "spr_skeletonSoldier_floor5_9_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_skeletonSoldier_prototype")
-"""
-NAME dlg_skeletonSoldier_floor5_9_3_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_skeletonSoldier_floor5_10_4_instance
-"""
-{var_pointer_eraseTargetId = "spr_skeletonSoldier_floor5_10_4"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_skeletonSoldier_prototype")
-"""
-NAME dlg_skeletonSoldier_floor5_10_4_instance
 
 # generated from TowerBitsyMonsterModel
 DLG dlg_skeletonSoldier_prototype
@@ -4300,64 +2276,11 @@ DLG dlg_skeletonSoldier_prototype
 {arg_calculateBattle_ememyDEF = 20}
 {arg_calculateBattle_ememyHP = 150}
 {arg_calculateBattle_ememyReward = 8}
+{arg_calculateBattle_ememyExp = 6}
 {arg_calculateBattle_ememyName = "skeleton-soldier"}
 (jump "fun_calculateBattle")
 """
 NAME dlg_skeletonSoldier_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_beastMonster_floor1_9_9_instance
-"""
-{var_pointer_eraseTargetId = "spr_beastMonster_floor1_9_9"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_beastMonster_prototype")
-"""
-NAME dlg_beastMonster_floor1_9_9_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_beastMonster_floor4_4_6_instance
-"""
-{var_pointer_eraseTargetId = "spr_beastMonster_floor4_4_6"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_beastMonster_prototype")
-"""
-NAME dlg_beastMonster_floor4_4_6_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_beastMonster_floor4_6_6_instance
-"""
-{var_pointer_eraseTargetId = "spr_beastMonster_floor4_6_6"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_beastMonster_prototype")
-"""
-NAME dlg_beastMonster_floor4_6_6_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_beastMonster_floor4_5_7_instance
-"""
-{var_pointer_eraseTargetId = "spr_beastMonster_floor4_5_7"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_beastMonster_prototype")
-"""
-NAME dlg_beastMonster_floor4_5_7_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_beastMonster_floor5_8_3_instance
-"""
-{var_pointer_eraseTargetId = "spr_beastMonster_floor5_8_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_beastMonster_prototype")
-"""
-NAME dlg_beastMonster_floor5_8_3_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_beastMonster_floor5_8_7_instance
-"""
-{var_pointer_eraseTargetId = "spr_beastMonster_floor5_8_7"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_beastMonster_prototype")
-"""
-NAME dlg_beastMonster_floor5_8_7_instance
 
 # generated from TowerBitsyMonsterModel
 DLG dlg_beastMonster_prototype
@@ -4366,28 +2289,11 @@ DLG dlg_beastMonster_prototype
 {arg_calculateBattle_ememyDEF = 45}
 {arg_calculateBattle_ememyHP = 300}
 {arg_calculateBattle_ememyReward = 13}
+{arg_calculateBattle_ememyExp = 10}
 {arg_calculateBattle_ememyName = "beast-monster"}
 (jump "fun_calculateBattle")
 """
 NAME dlg_beastMonster_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_juniorGuard_floor4_5_6_instance
-"""
-{var_pointer_eraseTargetId = "spr_juniorGuard_floor4_5_6"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_juniorGuard_prototype")
-"""
-NAME dlg_juniorGuard_floor4_5_6_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_juniorGuard_floor5_9_7_instance
-"""
-{var_pointer_eraseTargetId = "spr_juniorGuard_floor5_9_7"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_juniorGuard_prototype")
-"""
-NAME dlg_juniorGuard_floor5_9_7_instance
 
 # generated from TowerBitsyMonsterModel
 DLG dlg_juniorGuard_prototype
@@ -4396,55 +2302,11 @@ DLG dlg_juniorGuard_prototype
 {arg_calculateBattle_ememyDEF = 90}
 {arg_calculateBattle_ememyHP = 450}
 {arg_calculateBattle_ememyReward = 22}
+{arg_calculateBattle_ememyExp = 19}
 {arg_calculateBattle_ememyName = "junior-guard"}
 (jump "fun_calculateBattle")
 """
 NAME dlg_juniorGuard_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_largeBat_floor4_4_3_instance
-"""
-{var_pointer_eraseTargetId = "spr_largeBat_floor4_4_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_largeBat_prototype")
-"""
-NAME dlg_largeBat_floor4_4_3_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_largeBat_floor4_6_3_instance
-"""
-{var_pointer_eraseTargetId = "spr_largeBat_floor4_6_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_largeBat_prototype")
-"""
-NAME dlg_largeBat_floor4_6_3_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_largeBat_floor4_5_4_instance
-"""
-{var_pointer_eraseTargetId = "spr_largeBat_floor4_5_4"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_largeBat_prototype")
-"""
-NAME dlg_largeBat_floor4_5_4_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_largeBat_floor5_0_2_instance
-"""
-{var_pointer_eraseTargetId = "spr_largeBat_floor5_0_2"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_largeBat_prototype")
-"""
-NAME dlg_largeBat_floor5_0_2_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_largeBat_floor5_0_4_instance
-"""
-{var_pointer_eraseTargetId = "spr_largeBat_floor5_0_4"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_largeBat_prototype")
-"""
-NAME dlg_largeBat_floor5_0_4_instance
 
 # generated from TowerBitsyMonsterModel
 DLG dlg_largeBat_prototype
@@ -4453,19 +2315,11 @@ DLG dlg_largeBat_prototype
 {arg_calculateBattle_ememyDEF = 30}
 {arg_calculateBattle_ememyHP = 150}
 {arg_calculateBattle_ememyReward = 10}
+{arg_calculateBattle_ememyExp = 8}
 {arg_calculateBattle_ememyName = "large-bat"}
 (jump "fun_calculateBattle")
 """
 NAME dlg_largeBat_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_redBat_floor4_5_3_instance
-"""
-{var_pointer_eraseTargetId = "spr_redBat_floor4_5_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_redBat_prototype")
-"""
-NAME dlg_redBat_floor4_5_3_instance
 
 # generated from TowerBitsyMonsterModel
 DLG dlg_redBat_prototype
@@ -4474,6 +2328,7 @@ DLG dlg_redBat_prototype
 {arg_calculateBattle_ememyDEF = 90}
 {arg_calculateBattle_ememyHP = 550}
 {arg_calculateBattle_ememyReward = 25}
+{arg_calculateBattle_ememyExp = 20}
 {arg_calculateBattle_ememyName = "red-bat"}
 (jump "fun_calculateBattle")
 """
@@ -4486,6 +2341,7 @@ DLG dlg_whiteKnight_prototype
 {arg_calculateBattle_ememyDEF = 150}
 {arg_calculateBattle_ememyHP = 1300}
 {arg_calculateBattle_ememyReward = 40}
+{arg_calculateBattle_ememyExp = 35}
 {arg_calculateBattle_ememyName = "white-knight"}
 (jump "fun_calculateBattle")
 """
@@ -4498,6 +2354,7 @@ DLG dlg_monsterLord_prototype
 {arg_calculateBattle_ememyDEF = 125}
 {arg_calculateBattle_ememyHP = 700}
 {arg_calculateBattle_ememyReward = 32}
+{arg_calculateBattle_ememyExp = 30}
 {arg_calculateBattle_ememyName = "monster-lord"}
 (jump "fun_calculateBattle")
 """
@@ -4510,6 +2367,7 @@ DLG dlg_redWizard_prototype
 {arg_calculateBattle_ememyDEF = 260}
 {arg_calculateBattle_ememyHP = 500}
 {arg_calculateBattle_ememyReward = 47}
+{arg_calculateBattle_ememyExp = 45}
 {arg_calculateBattle_ememyName = "red-wizard"}
 (jump "fun_calculateBattle")
 """
@@ -4522,28 +2380,11 @@ DLG dlg_redLord_prototype
 {arg_calculateBattle_ememyDEF = 1000}
 {arg_calculateBattle_ememyHP = 15000}
 {arg_calculateBattle_ememyReward = 100}
+{arg_calculateBattle_ememyExp = 100}
 {arg_calculateBattle_ememyName = "red-lord"}
 (jump "fun_calculateBattle")
 """
 NAME dlg_redLord_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_goldenGuard_floor2_9_2_instance
-"""
-{var_pointer_eraseTargetId = "spr_goldenGuard_floor2_9_2"}
-{var_pointer_eraseSpriteRoomId = "room_floor2"}
-(jump "dlg_goldenGuard_prototype")
-"""
-NAME dlg_goldenGuard_floor2_9_2_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_goldenGuard_floor2_8_6_instance
-"""
-{var_pointer_eraseTargetId = "spr_goldenGuard_floor2_8_6"}
-{var_pointer_eraseSpriteRoomId = "room_floor2"}
-(jump "dlg_goldenGuard_prototype")
-"""
-NAME dlg_goldenGuard_floor2_8_6_instance
 
 # generated from TowerBitsyMonsterModel
 DLG dlg_goldenGuard_prototype
@@ -4552,19 +2393,11 @@ DLG dlg_goldenGuard_prototype
 {arg_calculateBattle_ememyDEF = 200}
 {arg_calculateBattle_ememyHP = 850}
 {arg_calculateBattle_ememyReward = 45}
+{arg_calculateBattle_ememyExp = 40}
 {arg_calculateBattle_ememyName = "golden-guard"}
 (jump "fun_calculateBattle")
 """
 NAME dlg_goldenGuard_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_goldenLeader_floor2_3_0_instance
-"""
-{var_pointer_eraseTargetId = "spr_goldenLeader_floor2_3_0"}
-{var_pointer_eraseSpriteRoomId = "room_floor2"}
-(jump "dlg_goldenLeader_prototype")
-"""
-NAME dlg_goldenLeader_floor2_3_0_instance
 
 # generated from TowerBitsyMonsterModel
 DLG dlg_goldenLeader_prototype
@@ -4573,6 +2406,7 @@ DLG dlg_goldenLeader_prototype
 {arg_calculateBattle_ememyDEF = 650}
 {arg_calculateBattle_ememyHP = 900}
 {arg_calculateBattle_ememyReward = 77}
+{arg_calculateBattle_ememyExp = 70}
 {arg_calculateBattle_ememyName = "golden-leader"}
 (jump "fun_calculateBattle")
 """
@@ -4585,6 +2419,7 @@ DLG dlg_skeletonLeader_prototype
 {arg_calculateBattle_ememyDEF = 50}
 {arg_calculateBattle_ememyHP = 400}
 {arg_calculateBattle_ememyReward = 15}
+{arg_calculateBattle_ememyExp = 12}
 {arg_calculateBattle_ememyName = "skeleton-leader"}
 (jump "fun_calculateBattle")
 """
@@ -4597,6 +2432,7 @@ DLG dlg_spiritWizard_prototype
 {arg_calculateBattle_ememyDEF = 730}
 {arg_calculateBattle_ememyHP = 1500}
 {arg_calculateBattle_ememyReward = 80}
+{arg_calculateBattle_ememyExp = 70}
 {arg_calculateBattle_ememyName = "spirit-wizard"}
 (jump "fun_calculateBattle")
 """
@@ -4609,6 +2445,7 @@ DLG dlg_spiritSamurai_prototype
 {arg_calculateBattle_ememyDEF = 900}
 {arg_calculateBattle_ememyHP = 1200}
 {arg_calculateBattle_ememyReward = 88}
+{arg_calculateBattle_ememyExp = 75}
 {arg_calculateBattle_ememyName = "spirit-samurai"}
 (jump "fun_calculateBattle")
 """
@@ -4621,6 +2458,7 @@ DLG dlg_spiritLord_prototype
 {arg_calculateBattle_ememyDEF = 1500}
 {arg_calculateBattle_ememyHP = 30000}
 {arg_calculateBattle_ememyReward = 250}
+{arg_calculateBattle_ememyExp = 250}
 {arg_calculateBattle_ememyName = "spirit-lord"}
 (jump "fun_calculateBattle")
 """
@@ -4633,6 +2471,7 @@ DLG dlg_linenWizard_prototype
 {arg_calculateBattle_ememyDEF = 70}
 {arg_calculateBattle_ememyHP = 250}
 {arg_calculateBattle_ememyReward = 20}
+{arg_calculateBattle_ememyExp = 17}
 {arg_calculateBattle_ememyName = "linen-wizard"}
 (jump "fun_calculateBattle")
 """
@@ -4645,6 +2484,7 @@ DLG dlg_ghostWarrior_prototype
 {arg_calculateBattle_ememyDEF = 590}
 {arg_calculateBattle_ememyHP = 2000}
 {arg_calculateBattle_ememyReward = 70}
+{arg_calculateBattle_ememyExp = 65}
 {arg_calculateBattle_ememyName = "ghost-warrior"}
 (jump "fun_calculateBattle")
 """
@@ -4657,64 +2497,11 @@ DLG dlg_ghostLeader_prototype
 {arg_calculateBattle_ememyDEF = 850}
 {arg_calculateBattle_ememyHP = 2500}
 {arg_calculateBattle_ememyReward = 84}
+{arg_calculateBattle_ememyExp = 75}
 {arg_calculateBattle_ememyName = "ghost-leader"}
 (jump "fun_calculateBattle")
 """
 NAME dlg_ghostLeader_prototype
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_juniorWizard_floor1_6_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_juniorWizard_floor1_6_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_juniorWizard_prototype")
-"""
-NAME dlg_juniorWizard_floor1_6_5_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_juniorWizard_floor5_5_0_instance
-"""
-{var_pointer_eraseTargetId = "spr_juniorWizard_floor5_5_0"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_juniorWizard_prototype")
-"""
-NAME dlg_juniorWizard_floor5_5_0_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_juniorWizard_floor5_8_0_instance
-"""
-{var_pointer_eraseTargetId = "spr_juniorWizard_floor5_8_0"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_juniorWizard_prototype")
-"""
-NAME dlg_juniorWizard_floor5_8_0_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_juniorWizard_floor5_4_1_instance
-"""
-{var_pointer_eraseTargetId = "spr_juniorWizard_floor5_4_1"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_juniorWizard_prototype")
-"""
-NAME dlg_juniorWizard_floor5_4_1_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_juniorWizard_floor5_9_1_instance
-"""
-{var_pointer_eraseTargetId = "spr_juniorWizard_floor5_9_1"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_juniorWizard_prototype")
-"""
-NAME dlg_juniorWizard_floor5_9_1_instance
-
-# generated from TowerBitsyMonsterModel
-DLG dlg_juniorWizard_floor5_2_3_instance
-"""
-{var_pointer_eraseTargetId = "spr_juniorWizard_floor5_2_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_juniorWizard_prototype")
-"""
-NAME dlg_juniorWizard_floor5_2_3_instance
 
 # generated from TowerBitsyMonsterModel
 DLG dlg_juniorWizard_prototype
@@ -4723,226 +2510,128 @@ DLG dlg_juniorWizard_prototype
 {arg_calculateBattle_ememyDEF = 25}
 {arg_calculateBattle_ememyHP = 125}
 {arg_calculateBattle_ememyReward = 10}
+{arg_calculateBattle_ememyExp = 7}
 {arg_calculateBattle_ememyName = "junior-wizard"}
 (jump "fun_calculateBattle")
 """
 NAME dlg_juniorWizard_prototype
 
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor0_5_7_instance
+# generated from TowerBitsyMonsterModel
+DLG dlg_seniorWizard_prototype
 """
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor0_5_7"}
-{var_pointer_eraseSpriteRoomId = "room_floor0"}
-(jump "dlg_yellowDoor_prototype")
+{arg_calculateBattle_ememyATK = 200}
+{arg_calculateBattle_ememyDEF = 110}
+{arg_calculateBattle_ememyHP = 100}
+{arg_calculateBattle_ememyReward = 30}
+{arg_calculateBattle_ememyExp = 25}
+{arg_calculateBattle_ememyName = "senior-wizard"}
+(jump "fun_calculateBattle")
 """
-NAME dlg_yellowDoor_floor0_5_7_instance
+NAME dlg_seniorWizard_prototype
 
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor1_3_2_instance
+# generated from TowerBitsyMonsterModel
+DLG dlg_stoneMonster_prototype
 """
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor1_3_2"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_yellowDoor_prototype")
+{arg_calculateBattle_ememyATK = 115}
+{arg_calculateBattle_ememyDEF = 65}
+{arg_calculateBattle_ememyHP = 500}
+{arg_calculateBattle_ememyReward = 15}
+{arg_calculateBattle_ememyExp = 15}
+{arg_calculateBattle_ememyName = "stone-monster"}
+(jump "fun_calculateBattle")
 """
-NAME dlg_yellowDoor_floor1_3_2_instance
+NAME dlg_stoneMonster_prototype
 
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor1_1_4_instance
+# generated from TowerBitsyMonsterModel
+DLG dlg_beastWarrior_prototype
 """
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor1_1_4"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_yellowDoor_prototype")
+{arg_calculateBattle_ememyATK = 450}
+{arg_calculateBattle_ememyDEF = 330}
+{arg_calculateBattle_ememyHP = 900}
+{arg_calculateBattle_ememyReward = 50}
+{arg_calculateBattle_ememyExp = 50}
+{arg_calculateBattle_ememyName = "beast-warrior"}
+(jump "fun_calculateBattle")
 """
-NAME dlg_yellowDoor_floor1_1_4_instance
+NAME dlg_beastWarrior_prototype
 
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor1_5_5_instance
+# generated from TowerBitsyMonsterModel
+DLG dlg_doppelsoldner_prototype
 """
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor1_5_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_yellowDoor_prototype")
+{arg_calculateBattle_ememyATK = 620}
+{arg_calculateBattle_ememyDEF = 520}
+{arg_calculateBattle_ememyHP = 1200}
+{arg_calculateBattle_ememyReward = 65}
+{arg_calculateBattle_ememyExp = 75}
+{arg_calculateBattle_ememyName = "doppelsoldner"}
+(jump "fun_calculateBattle")
 """
-NAME dlg_yellowDoor_floor1_5_5_instance
+NAME dlg_doppelsoldner_prototype
 
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor1_1_7_instance
+# generated from TowerBitsyMonsterModel
+DLG dlg_ghostGuard_prototype
 """
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor1_1_7"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_yellowDoor_prototype")
+{arg_calculateBattle_ememyATK = 500}
+{arg_calculateBattle_ememyDEF = 400}
+{arg_calculateBattle_ememyHP = 1250}
+{arg_calculateBattle_ememyReward = 55}
+{arg_calculateBattle_ememyExp = 55}
+{arg_calculateBattle_ememyName = "ghost-guard"}
+(jump "fun_calculateBattle")
 """
-NAME dlg_yellowDoor_floor1_1_7_instance
+NAME dlg_ghostGuard_prototype
 
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor1_9_8_instance
+# generated from TowerBitsyMonsterModel
+DLG dlg_seniorGuard_prototype
 """
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor1_9_8"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_yellowDoor_prototype")
+{arg_calculateBattle_ememyATK = 560}
+{arg_calculateBattle_ememyDEF = 460}
+{arg_calculateBattle_ememyHP = 1500}
+{arg_calculateBattle_ememyReward = 60}
+{arg_calculateBattle_ememyExp = 60}
+{arg_calculateBattle_ememyName = "senior-guard"}
+(jump "fun_calculateBattle")
 """
-NAME dlg_yellowDoor_floor1_9_8_instance
+NAME dlg_seniorGuard_prototype
 
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor2_9_3_instance
+# generated from TowerBitsyMonsterModel
+DLG dlg_shadowWarrior_prototype
 """
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor2_9_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor2"}
-(jump "dlg_yellowDoor_prototype")
+{arg_calculateBattle_ememyATK = 1150}
+{arg_calculateBattle_ememyDEF = 1050}
+{arg_calculateBattle_ememyHP = 3100}
+{arg_calculateBattle_ememyReward = 92}
+{arg_calculateBattle_ememyExp = 80}
+{arg_calculateBattle_ememyName = "shadow-warrior"}
+(jump "fun_calculateBattle")
 """
-NAME dlg_yellowDoor_floor2_9_3_instance
+NAME dlg_shadowWarrior_prototype
 
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor2_7_4_instance
+# generated from TowerBitsyMonsterModel
+DLG dlg_bloodShadow_prototype
 """
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor2_7_4"}
-{var_pointer_eraseSpriteRoomId = "room_floor2"}
-(jump "dlg_yellowDoor_prototype")
+{arg_calculateBattle_ememyATK = 5000}
+{arg_calculateBattle_ememyDEF = 4000}
+{arg_calculateBattle_ememyHP = 99999}
+{arg_calculateBattle_ememyReward = 0}
+{arg_calculateBattle_ememyExp = 0}
+{arg_calculateBattle_ememyName = "blood-shadow"}
+(jump "fun_calculateBattle")
 """
-NAME dlg_yellowDoor_floor2_7_4_instance
+NAME dlg_bloodShadow_prototype
 
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor2_2_5_instance
+# generated from TowerBitsyMonsterModel
+DLG dlg_demonDragon_prototype
 """
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor2_2_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor2"}
-(jump "dlg_yellowDoor_prototype")
+{arg_calculateBattle_ememyATK = 9999}
+{arg_calculateBattle_ememyDEF = 5000}
+{arg_calculateBattle_ememyHP = 99999}
+{arg_calculateBattle_ememyReward = 0}
+{arg_calculateBattle_ememyExp = 0}
+{arg_calculateBattle_ememyName = "demon-dragon"}
+(jump "fun_calculateBattle")
 """
-NAME dlg_yellowDoor_floor2_2_5_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor2_5_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor2_5_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor2"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor2_5_5_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor2_8_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor2_8_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor2"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor2_8_5_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor2_2_7_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor2_2_7"}
-{var_pointer_eraseSpriteRoomId = "room_floor2"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor2_2_7_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor3_5_2_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor3_5_2"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor3_5_2_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor3_1_3_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor3_1_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor3_1_3_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor3_7_7_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor3_7_7"}
-{var_pointer_eraseSpriteRoomId = "room_floor3"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor3_7_7_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor4_0_1_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor4_0_1"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor4_0_1_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor4_2_1_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor4_2_1"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor4_2_1_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor4_8_1_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor4_8_1"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor4_8_1_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor4_10_1_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor4_10_1"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor4_10_1_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor5_8_2_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor5_8_2"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor5_8_2_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor5_1_3_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor5_1_3"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor5_1_3_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor5_5_8_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor5_5_8"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor5_5_8_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor5_9_8_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor5_9_8"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor5_9_8_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_yellowDoor_floor5_8_9_instance
-"""
-{var_pointer_eraseTargetId = "spr_yellowDoor_floor5_8_9"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_yellowDoor_prototype")
-"""
-NAME dlg_yellowDoor_floor5_8_9_instance
+NAME dlg_demonDragon_prototype
 
 # generated from TowerBitsyDoorModel
 DLG dlg_yellowDoor_prototype
@@ -4958,33 +2647,6 @@ DLG dlg_yellowDoor_prototype
 NAME dlg_yellowDoor_prototype
 
 # generated from TowerBitsyDoorModel
-DLG dlg_blueDoor_floor2_5_7_instance
-"""
-{var_pointer_eraseTargetId = "spr_blueDoor_floor2_5_7"}
-{var_pointer_eraseSpriteRoomId = "room_floor2"}
-(jump "dlg_blueDoor_prototype")
-"""
-NAME dlg_blueDoor_floor2_5_7_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_blueDoor_floor4_5_8_instance
-"""
-{var_pointer_eraseTargetId = "spr_blueDoor_floor4_5_8"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_blueDoor_prototype")
-"""
-NAME dlg_blueDoor_floor4_5_8_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_blueDoor_floor5_7_8_instance
-"""
-{var_pointer_eraseTargetId = "spr_blueDoor_floor5_7_8"}
-{var_pointer_eraseSpriteRoomId = "room_floor5"}
-(jump "dlg_blueDoor_prototype")
-"""
-NAME dlg_blueDoor_floor5_7_8_instance
-
-# generated from TowerBitsyDoorModel
 DLG dlg_blueDoor_prototype
 """
 {
@@ -4996,24 +2658,6 @@ DLG dlg_blueDoor_prototype
 }
 """
 NAME dlg_blueDoor_prototype
-
-# generated from TowerBitsyDoorModel
-DLG dlg_redDoor_floor1_5_8_instance
-"""
-{var_pointer_eraseTargetId = "spr_redDoor_floor1_5_8"}
-{var_pointer_eraseSpriteRoomId = "room_floor1"}
-(jump "dlg_redDoor_prototype")
-"""
-NAME dlg_redDoor_floor1_5_8_instance
-
-# generated from TowerBitsyDoorModel
-DLG dlg_redDoor_floor4_5_5_instance
-"""
-{var_pointer_eraseTargetId = "spr_redDoor_floor4_5_5"}
-{var_pointer_eraseSpriteRoomId = "room_floor4"}
-(jump "dlg_redDoor_prototype")
-"""
-NAME dlg_redDoor_floor4_5_5_instance
 
 # generated from TowerBitsyDoorModel
 DLG dlg_redDoor_prototype
@@ -5058,3 +2702,42 @@ VAR member_playerHasFaeryCross
 
 VAR globalVar_saveState
 -1
+
+VAR member_playerGot2FSword
+0
+
+VAR member_playerGot2FShield
+0
+
+VAR member_playerGot22FBlessing
+0
+
+VAR member_playerThiefStage
+0
+
+VAR member_playerHasForecast
+0
+
+VAR member_playerHasJump
+0
+
+VAR member_playerHasHammer
+0
+
+VAR member_playerHasFireWand
+0
+
+VAR member_playerHasHeartWand
+0
+
+VAR member_playerHasIceWand
+0
+
+VAR member_playerGotPrincessGift
+0
+
+VAR member_playerGot15FElderBoost
+0
+
+VAR member_playerGot15FMerchantBoost
+0
