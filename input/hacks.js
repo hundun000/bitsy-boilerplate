@@ -1,4 +1,5 @@
 import '@bitsy/hecks/src/dialog choices';
+import '../modifiedHacks/v8/dialog choices ok';
 import '@bitsy/hecks/src/long dialog';
 import '@bitsy/hecks/src/dialog jump';
 import '../modifiedHacks/v8/edit image from dialog';
